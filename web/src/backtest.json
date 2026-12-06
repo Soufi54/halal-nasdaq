@@ -1,4779 +1,4779 @@
 {
-  "date": "2026-11-29",
+  "date": "2026-12-06",
   "methodology": "Static composition backtest using current halal screening applied historically. Weights redistributed pro-rata. Weekly resampling.",
   "disclaimer": "Past performance does not guarantee future results. This backtest uses current composition, not historical screening.",
   "nasdaq100": {
     "1y": {
-      "start_date": "2025-12-05",
-      "end_date": "2026-11-27",
+      "start_date": "2025-12-12",
+      "end_date": "2026-12-04",
       "data_points": 52,
       "available_tickers": 66,
       "total_tickers": 66,
-      "halal_return_pct": 25.25,
-      "index_return_pct": 5.98,
-      "outperformance_pct": 19.27,
+      "halal_return_pct": 25.39,
+      "index_return_pct": 5.32,
+      "outperformance_pct": 20.07,
       "series": [
         {
-          "date": "2025-12-05",
-          "halal": 101.43,
-          "index": 101.35
-        },
-        {
           "date": "2025-12-12",
-          "halal": 99.73,
-          "index": 99.42
+          "halal": 98.17,
+          "index": 98.29
         },
         {
           "date": "2025-12-19",
-          "halal": 100.31,
-          "index": 99.98
+          "halal": 98.76,
+          "index": 98.84
         },
         {
           "date": "2025-12-26",
-          "halal": 101.82,
-          "index": 101.22
+          "halal": 100.22,
+          "index": 100.07
         },
         {
           "date": "2026-01-02",
-          "halal": 101.17,
-          "index": 99.47
+          "halal": 99.6,
+          "index": 98.34
         },
         {
           "date": "2026-01-09",
-          "halal": 101.41,
-          "index": 101.67
+          "halal": 99.97,
+          "index": 100.51
         },
         {
           "date": "2026-01-16",
-          "halal": 101.91,
-          "index": 100.79
+          "halal": 100.51,
+          "index": 99.64
         },
         {
           "date": "2026-01-23",
-          "halal": 101.8,
-          "index": 101.03
+          "halal": 100.48,
+          "index": 99.88
         },
         {
           "date": "2026-01-30",
-          "halal": 103.25,
-          "index": 100.89
+          "halal": 101.88,
+          "index": 99.74
         },
         {
           "date": "2026-02-06",
-          "halal": 104.12,
-          "index": 98.91
+          "halal": 102.64,
+          "index": 97.78
         },
         {
           "date": "2026-02-13",
-          "halal": 101.85,
-          "index": 97.65
+          "halal": 100.54,
+          "index": 96.54
         },
         {
           "date": "2026-02-20",
-          "halal": 103.73,
-          "index": 98.77
+          "halal": 102.26,
+          "index": 97.65
         },
         {
           "date": "2026-02-27",
-          "halal": 102.02,
-          "index": 98.53
+          "halal": 100.64,
+          "index": 97.4
         },
         {
           "date": "2026-03-06",
-          "halal": 99.94,
-          "index": 97.3
+          "halal": 98.6,
+          "index": 96.19
         },
         {
           "date": "2026-03-13",
-          "halal": 99.66,
-          "index": 96.32
+          "halal": 98.43,
+          "index": 95.23
         },
         {
           "date": "2026-03-20",
-          "halal": 97.87,
-          "index": 94.43
+          "halal": 96.68,
+          "index": 93.36
         },
         {
           "date": "2026-03-27",
-          "halal": 95.83,
-          "index": 91.39
+          "halal": 94.57,
+          "index": 90.35
         },
         {
           "date": "2026-04-03",
-          "halal": 99.54,
-          "index": 95.03
+          "halal": 98.27,
+          "index": 93.94
         },
         {
           "date": "2026-04-10",
-          "halal": 104.65,
-          "index": 99.26
+          "halal": 103.34,
+          "index": 98.13
         },
         {
           "date": "2026-04-17",
-          "halal": 111.52,
-          "index": 105.4
+          "halal": 110.19,
+          "index": 104.2
         },
         {
           "date": "2026-04-24",
-          "halal": 115.16,
-          "index": 107.84
+          "halal": 113.89,
+          "index": 106.61
         },
         {
           "date": "2026-05-01",
-          "halal": 116.57,
-          "index": 109.51
+          "halal": 115.41,
+          "index": 108.26
         },
         {
           "date": "2026-05-08",
-          "halal": 125.44,
-          "index": 115.53
+          "halal": 124.49,
+          "index": 114.22
         },
         {
           "date": "2026-05-15",
-          "halal": 126.71,
-          "index": 115.16
+          "halal": 125.82,
+          "index": 113.85
         },
         {
           "date": "2026-05-22",
-          "halal": 129.41,
-          "index": 116.56
+          "halal": 128.65,
+          "index": 115.23
         },
         {
           "date": "2026-05-29",
-          "halal": 132.81,
-          "index": 119.93
+          "halal": 132.35,
+          "index": 118.57
         },
         {
           "date": "2026-06-05",
-          "halal": 127.84,
-          "index": 114.53
+          "halal": 127.32,
+          "index": 113.23
         },
         {
           "date": "2026-06-12",
-          "halal": 129.83,
-          "index": 117.18
+          "halal": 129.55,
+          "index": 115.84
         },
         {
           "date": "2026-06-19",
-          "halal": 133.88,
-          "index": 120.31
+          "halal": 133.67,
+          "index": 118.94
         },
         {
           "date": "2026-06-26",
-          "halal": 127.51,
-          "index": 114.9
+          "halal": 127.54,
+          "index": 113.59
         },
         {
           "date": "2026-07-03",
-          "halal": 130.66,
-          "index": 115.88
+          "halal": 130.57,
+          "index": 114.56
         },
         {
           "date": "2026-07-10",
-          "halal": 135.23,
-          "index": 117.98
+          "halal": 135.01,
+          "index": 116.64
         },
         {
           "date": "2026-07-17",
-          "halal": 131.88,
-          "index": 113.08
+          "halal": 131.54,
+          "index": 111.79
         },
         {
           "date": "2026-07-24",
-          "halal": 130.87,
-          "index": 111.27
+          "halal": 130.46,
+          "index": 110.0
         },
         {
           "date": "2026-07-31",
-          "halal": 127.33,
-          "index": 111.88
+          "halal": 127.02,
+          "index": 110.61
         },
         {
           "date": "2026-08-07",
-          "halal": 134.89,
-          "index": 117.58
+          "halal": 134.52,
+          "index": 116.24
         },
         {
           "date": "2026-08-14",
-          "halal": 135.33,
-          "index": 118.89
+          "halal": 135.11,
+          "index": 117.53
         },
         {
           "date": "2026-08-21",
-          "halal": 133.15,
-          "index": 116.02
+          "halal": 132.87,
+          "index": 114.7
         },
         {
           "date": "2026-08-28",
-          "halal": 133.89,
-          "index": 116.51
+          "halal": 133.58,
+          "index": 115.18
         },
         {
           "date": "2026-09-04",
-          "halal": 135.41,
-          "index": 116.92
+          "halal": 134.98,
+          "index": 115.59
         },
         {
           "date": "2026-09-11",
-          "halal": 135.47,
-          "index": 116.26
+          "halal": 135.09,
+          "index": 114.93
         },
         {
           "date": "2026-09-18",
-          "halal": 137.07,
-          "index": 117.32
+          "halal": 136.8,
+          "index": 115.99
         },
         {
           "date": "2026-09-25",
-          "halal": 140.85,
-          "index": 121.2
+          "halal": 140.65,
+          "index": 119.82
         },
         {
           "date": "2026-10-02",
-          "halal": 142.08,
-          "index": 122.03
+          "halal": 141.95,
+          "index": 120.64
         },
         {
           "date": "2026-10-09",
-          "halal": 141.87,
-          "index": 122.3
+          "halal": 141.81,
+          "index": 120.91
         },
         {
           "date": "2026-10-16",
-          "halal": 134.86,
-          "index": 115.55
+          "halal": 134.42,
+          "index": 114.23
         },
         {
           "date": "2026-10-23",
-          "halal": 135.23,
-          "index": 114.67
+          "halal": 134.91,
+          "index": 113.36
         },
         {
           "date": "2026-10-30",
-          "halal": 134.91,
-          "index": 112.41
+          "halal": 134.6,
+          "index": 111.13
         },
         {
           "date": "2026-11-06",
-          "halal": 125.61,
-          "index": 106.81
+          "halal": 125.0,
+          "index": 105.59
         },
         {
           "date": "2026-11-13",
-          "halal": 129.85,
-          "index": 110.68
+          "halal": 129.67,
+          "index": 109.42
         },
         {
           "date": "2026-11-20",
-          "halal": 114.52,
-          "index": 99.05
+          "halal": 114.55,
+          "index": 97.92
         },
         {
           "date": "2026-11-27",
-          "halal": 125.25,
-          "index": 105.98
+          "halal": 125.06,
+          "index": 104.77
+        },
+        {
+          "date": "2026-12-04",
+          "halal": 125.39,
+          "index": 105.32
         }
       ]
     },
     "3y": {
-      "start_date": "2023-12-01",
-      "end_date": "2026-11-27",
+      "start_date": "2023-12-08",
+      "end_date": "2026-12-04",
       "data_points": 157,
       "available_tickers": 66,
       "total_tickers": 66,
-      "halal_return_pct": 179.55,
-      "index_return_pct": 70.28,
-      "outperformance_pct": 109.27,
+      "halal_return_pct": 181.58,
+      "index_return_pct": 70.47,
+      "outperformance_pct": 111.11,
       "series": [
         {
-          "date": "2023-12-01",
-          "halal": 100.38,
-          "index": 100.29
-        },
-        {
           "date": "2023-12-08",
-          "halal": 101.65,
-          "index": 100.86
+          "halal": 100.94,
+          "index": 100.45
         },
         {
           "date": "2023-12-15",
-          "halal": 106.71,
-          "index": 104.25
+          "halal": 106.08,
+          "index": 103.82
         },
         {
           "date": "2023-12-22",
-          "halal": 106.56,
-          "index": 105.24
+          "halal": 105.97,
+          "index": 104.81
         },
         {
           "date": "2023-12-29",
-          "halal": 106.94,
-          "index": 105.59
+          "halal": 106.33,
+          "index": 105.15
         },
         {
           "date": "2024-01-05",
-          "halal": 102.79,
-          "index": 102.29
+          "halal": 102.21,
+          "index": 101.88
         },
         {
           "date": "2024-01-12",
-          "halal": 106.58,
-          "index": 105.6
+          "halal": 105.91,
+          "index": 105.16
         },
         {
           "date": "2024-01-19",
-          "halal": 111.73,
-          "index": 108.59
+          "halal": 110.98,
+          "index": 108.15
         },
         {
           "date": "2024-01-26",
-          "halal": 111.39,
-          "index": 109.27
+          "halal": 110.61,
+          "index": 108.82
         },
         {
           "date": "2024-02-02",
-          "halal": 112.52,
-          "index": 110.61
+          "halal": 111.64,
+          "index": 110.16
         },
         {
           "date": "2024-02-09",
-          "halal": 117.12,
-          "index": 112.69
+          "halal": 116.1,
+          "index": 112.22
         },
         {
           "date": "2024-02-16",
-          "halal": 115.72,
-          "index": 111.01
+          "halal": 114.67,
+          "index": 110.56
         },
         {
           "date": "2024-02-23",
-          "halal": 117.99,
-          "index": 112.62
+          "halal": 116.71,
+          "index": 112.15
         },
         {
           "date": "2024-03-01",
-          "halal": 122.09,
-          "index": 114.89
+          "halal": 120.88,
+          "index": 114.42
         },
         {
           "date": "2024-03-08",
-          "halal": 120.0,
-          "index": 113.19
+          "halal": 118.68,
+          "index": 112.73
         },
         {
           "date": "2024-03-15",
-          "halal": 118.04,
-          "index": 111.88
+          "halal": 116.61,
+          "index": 111.42
         },
         {
           "date": "2024-03-22",
-          "halal": 122.38,
-          "index": 115.24
+          "halal": 120.93,
+          "index": 114.77
         },
         {
           "date": "2024-03-29",
-          "halal": 121.91,
-          "index": 114.63
+          "halal": 120.58,
+          "index": 114.16
         },
         {
           "date": "2024-04-05",
-          "halal": 119.65,
-          "index": 113.72
+          "halal": 118.37,
+          "index": 113.25
         },
         {
           "date": "2024-04-12",
-          "halal": 120.34,
-          "index": 113.15
+          "halal": 118.99,
+          "index": 112.69
         },
         {
           "date": "2024-04-19",
-          "halal": 110.21,
-          "index": 107.05
+          "halal": 109.07,
+          "index": 106.61
         },
         {
           "date": "2024-04-26",
-          "halal": 118.11,
-          "index": 111.27
+          "halal": 116.79,
+          "index": 110.82
         },
         {
           "date": "2024-05-03",
-          "halal": 121.1,
-          "index": 112.43
+          "halal": 119.65,
+          "index": 111.97
         },
         {
           "date": "2024-05-10",
-          "halal": 121.96,
-          "index": 114.13
+          "halal": 120.53,
+          "index": 113.66
         },
         {
           "date": "2024-05-17",
-          "halal": 126.16,
-          "index": 116.63
+          "halal": 124.72,
+          "index": 116.15
         },
         {
           "date": "2024-05-24",
-          "halal": 130.31,
-          "index": 118.23
+          "halal": 128.6,
+          "index": 117.75
         },
         {
           "date": "2024-05-31",
-          "halal": 129.84,
-          "index": 116.36
+          "halal": 127.95,
+          "index": 115.88
         },
         {
           "date": "2024-06-07",
-          "halal": 134.63,
-          "index": 119.52
+          "halal": 132.55,
+          "index": 119.03
         },
         {
           "date": "2024-06-14",
-          "halal": 143.04,
-          "index": 123.71
+          "halal": 140.72,
+          "index": 123.21
         },
         {
           "date": "2024-06-21",
-          "halal": 141.73,
-          "index": 123.97
+          "halal": 139.53,
+          "index": 123.46
         },
         {
           "date": "2024-06-28",
-          "halal": 142.06,
-          "index": 123.89
+          "halal": 139.91,
+          "index": 123.38
         },
         {
           "date": "2024-07-05",
-          "halal": 149.68,
-          "index": 128.3
+          "halal": 147.43,
+          "index": 127.77
         },
         {
           "date": "2024-07-12",
-          "halal": 152.01,
-          "index": 127.95
+          "halal": 149.66,
+          "index": 127.43
         },
         {
           "date": "2024-07-19",
-          "halal": 143.33,
-          "index": 122.89
+          "halal": 141.04,
+          "index": 122.39
         },
         {
           "date": "2024-07-26",
-          "halal": 138.67,
-          "index": 119.72
+          "halal": 136.43,
+          "index": 119.23
         },
         {
           "date": "2024-08-02",
-          "halal": 132.59,
-          "index": 116.04
+          "halal": 130.26,
+          "index": 115.56
         },
         {
           "date": "2024-08-09",
-          "halal": 132.85,
-          "index": 116.47
+          "halal": 130.69,
+          "index": 115.99
         },
         {
           "date": "2024-08-16",
-          "halal": 144.42,
-          "index": 122.83
+          "halal": 141.97,
+          "index": 122.33
         },
         {
           "date": "2024-08-23",
-          "halal": 146.58,
-          "index": 124.12
+          "halal": 144.04,
+          "index": 123.61
         },
         {
           "date": "2024-08-30",
-          "halal": 144.28,
-          "index": 123.15
+          "halal": 141.9,
+          "index": 122.65
         },
         {
           "date": "2024-09-06",
-          "halal": 132.97,
-          "index": 116.02
+          "halal": 130.83,
+          "index": 115.55
         },
         {
           "date": "2024-09-13",
-          "halal": 143.25,
-          "index": 122.91
+          "halal": 140.84,
+          "index": 122.41
         },
         {
           "date": "2024-09-20",
-          "halal": 145.2,
-          "index": 124.75
+          "halal": 142.89,
+          "index": 124.24
         },
         {
           "date": "2024-09-27",
-          "halal": 149.48,
-          "index": 126.04
+          "halal": 147.16,
+          "index": 125.53
         },
         {
           "date": "2024-10-04",
-          "halal": 149.54,
-          "index": 126.19
+          "halal": 147.17,
+          "index": 125.67
         },
         {
           "date": "2024-10-11",
-          "halal": 152.07,
-          "index": 127.75
+          "halal": 149.58,
+          "index": 127.23
         },
         {
           "date": "2024-10-18",
-          "halal": 152.96,
-          "index": 128.04
+          "halal": 150.36,
+          "index": 127.52
         },
         {
           "date": "2024-10-25",
-          "halal": 154.53,
-          "index": 128.26
+          "halal": 151.88,
+          "index": 127.74
         },
         {
           "date": "2024-11-01",
-          "halal": 149.28,
-          "index": 126.22
+          "halal": 146.74,
+          "index": 125.7
         },
         {
           "date": "2024-11-08",
-          "halal": 160.14,
-          "index": 133.13
+          "halal": 157.55,
+          "index": 132.59
         },
         {
           "date": "2024-11-15",
-          "halal": 153.89,
-          "index": 128.58
+          "halal": 151.29,
+          "index": 128.06
         },
         {
           "date": "2024-11-22",
-          "halal": 157.91,
-          "index": 130.97
+          "halal": 155.34,
+          "index": 130.44
         },
         {
           "date": "2024-11-29",
-          "halal": 158.23,
-          "index": 131.99
+          "halal": 155.61,
+          "index": 131.45
         },
         {
           "date": "2024-12-06",
-          "halal": 163.16,
-          "index": 136.33
+          "halal": 160.52,
+          "index": 135.77
         },
         {
           "date": "2024-12-13",
-          "halal": 165.81,
-          "index": 137.38
+          "halal": 163.26,
+          "index": 136.82
         },
         {
           "date": "2024-12-20",
-          "halal": 163.19,
-          "index": 134.3
+          "halal": 160.46,
+          "index": 133.75
         },
         {
           "date": "2024-12-27",
-          "halal": 166.06,
-          "index": 135.53
+          "halal": 163.29,
+          "index": 134.98
         },
         {
           "date": "2025-01-03",
-          "halal": 164.99,
-          "index": 134.5
+          "halal": 162.18,
+          "index": 133.95
         },
         {
           "date": "2025-01-10",
-          "halal": 160.87,
-          "index": 131.55
+          "halal": 158.27,
+          "index": 131.01
         },
         {
           "date": "2025-01-17",
-          "halal": 164.88,
-          "index": 135.32
+          "halal": 162.38,
+          "index": 134.77
         },
         {
           "date": "2025-01-24",
-          "halal": 165.01,
-          "index": 137.37
+          "halal": 162.52,
+          "index": 136.8
         },
         {
           "date": "2025-01-31",
-          "halal": 160.77,
-          "index": 135.46
+          "halal": 158.47,
+          "index": 134.91
         },
         {
           "date": "2025-02-07",
-          "halal": 160.56,
-          "index": 135.63
+          "halal": 158.19,
+          "index": 135.07
         },
         {
           "date": "2025-02-14",
-          "halal": 168.1,
-          "index": 139.58
+          "halal": 165.54,
+          "index": 139.0
         },
         {
           "date": "2025-02-21",
-          "halal": 165.6,
-          "index": 136.45
+          "halal": 163.05,
+          "index": 135.89
         },
         {
           "date": "2025-02-28",
-          "halal": 157.98,
-          "index": 131.8
+          "halal": 155.55,
+          "index": 131.26
         },
         {
           "date": "2025-03-07",
-          "halal": 151.6,
-          "index": 127.55
+          "halal": 149.28,
+          "index": 127.03
         },
         {
           "date": "2025-03-14",
-          "halal": 148.55,
-          "index": 124.41
+          "halal": 146.33,
+          "index": 123.9
         },
         {
           "date": "2025-03-21",
-          "halal": 148.61,
-          "index": 124.71
+          "halal": 146.42,
+          "index": 124.2
         },
         {
           "date": "2025-03-28",
-          "halal": 144.35,
-          "index": 121.81
+          "halal": 142.24,
+          "index": 121.31
         },
         {
           "date": "2025-04-04",
-          "halal": 125.68,
-          "index": 109.79
+          "halal": 123.77,
+          "index": 109.34
         },
         {
           "date": "2025-04-11",
-          "halal": 137.69,
-          "index": 118.03
+          "halal": 135.52,
+          "index": 117.55
         },
         {
           "date": "2025-04-18",
-          "halal": 133.44,
-          "index": 115.35
+          "halal": 131.44,
+          "index": 114.88
         },
         {
           "date": "2025-04-25",
-          "halal": 144.82,
-          "index": 122.75
+          "halal": 142.73,
+          "index": 122.24
         },
         {
           "date": "2025-05-02",
-          "halal": 147.52,
-          "index": 126.97
+          "halal": 145.46,
+          "index": 126.45
         },
         {
           "date": "2025-05-09",
-          "halal": 147.68,
-          "index": 126.75
+          "halal": 145.65,
+          "index": 126.23
         },
         {
           "date": "2025-05-16",
-          "halal": 162.3,
-          "index": 135.46
+          "halal": 159.99,
+          "index": 134.91
         },
         {
           "date": "2025-05-23",
-          "halal": 155.96,
-          "index": 132.28
+          "halal": 153.84,
+          "index": 131.73
         },
         {
           "date": "2025-05-30",
-          "halal": 159.38,
-          "index": 134.84
+          "halal": 157.19,
+          "index": 134.29
         },
         {
           "date": "2025-06-06",
-          "halal": 162.71,
-          "index": 137.65
+          "halal": 160.49,
+          "index": 137.08
         },
         {
           "date": "2025-06-13",
-          "halal": 162.87,
-          "index": 136.88
+          "halal": 160.78,
+          "index": 136.32
         },
         {
           "date": "2025-06-20",
-          "halal": 165.39,
-          "index": 136.84
+          "halal": 163.33,
+          "index": 136.28
         },
         {
           "date": "2025-06-27",
-          "halal": 172.18,
-          "index": 142.53
+          "halal": 169.95,
+          "index": 141.94
         },
         {
           "date": "2025-07-04",
-          "halal": 176.0,
-          "index": 144.64
+          "halal": 173.61,
+          "index": 144.05
         },
         {
           "date": "2025-07-11",
-          "halal": 176.28,
-          "index": 144.12
+          "halal": 173.77,
+          "index": 143.52
         },
         {
           "date": "2025-07-18",
-          "halal": 178.82,
-          "index": 145.95
+          "halal": 176.21,
+          "index": 145.35
         },
         {
           "date": "2025-07-25",
-          "halal": 179.52,
-          "index": 147.28
+          "halal": 176.85,
+          "index": 146.68
         },
         {
           "date": "2025-08-01",
-          "halal": 174.36,
-          "index": 144.03
+          "halal": 171.66,
+          "index": 143.44
         },
         {
           "date": "2025-08-08",
-          "halal": 185.75,
-          "index": 149.41
+          "halal": 182.64,
+          "index": 148.79
         },
         {
           "date": "2025-08-15",
-          "halal": 187.03,
-          "index": 150.13
+          "halal": 183.98,
+          "index": 149.52
         },
         {
           "date": "2025-08-22",
-          "halal": 185.78,
-          "index": 148.74
+          "halal": 182.81,
+          "index": 148.13
         },
         {
           "date": "2025-08-29",
-          "halal": 185.48,
-          "index": 148.33
+          "halal": 182.56,
+          "index": 147.72
         },
         {
           "date": "2025-09-05",
-          "halal": 188.59,
-          "index": 149.8
+          "halal": 185.8,
+          "index": 149.19
         },
         {
           "date": "2025-09-12",
-          "halal": 194.71,
-          "index": 152.56
+          "halal": 192.0,
+          "index": 151.93
         },
         {
           "date": "2025-09-19",
-          "halal": 201.15,
-          "index": 155.86
+          "halal": 198.55,
+          "index": 155.22
         },
         {
           "date": "2025-09-26",
-          "halal": 203.96,
-          "index": 155.16
+          "halal": 201.21,
+          "index": 154.52
         },
         {
           "date": "2025-10-03",
-          "halal": 210.32,
-          "index": 157.03
+          "halal": 207.6,
+          "index": 156.39
         },
         {
           "date": "2025-10-10",
-          "halal": 204.73,
-          "index": 153.47
+          "halal": 202.28,
+          "index": 152.84
         },
         {
           "date": "2025-10-17",
-          "halal": 212.35,
-          "index": 157.23
+          "halal": 209.99,
+          "index": 156.58
         },
         {
           "date": "2025-10-24",
-          "halal": 218.11,
-          "index": 160.66
+          "halal": 215.78,
+          "index": 160.0
         },
         {
           "date": "2025-10-31",
-          "halal": 225.57,
-          "index": 163.77
+          "halal": 223.04,
+          "index": 163.1
         },
         {
           "date": "2025-11-07",
-          "halal": 218.83,
-          "index": 158.74
+          "halal": 216.57,
+          "index": 158.09
         },
         {
           "date": "2025-11-14",
-          "halal": 219.16,
-          "index": 158.51
+          "halal": 216.88,
+          "index": 157.86
         },
         {
           "date": "2025-11-21",
-          "halal": 211.46,
-          "index": 153.62
+          "halal": 208.99,
+          "index": 152.99
         },
         {
           "date": "2025-11-28",
-          "halal": 222.49,
-          "index": 161.22
+          "halal": 220.29,
+          "index": 160.56
         },
         {
           "date": "2025-12-05",
-          "halal": 226.38,
-          "index": 162.84
+          "halal": 224.17,
+          "index": 162.17
         },
         {
           "date": "2025-12-12",
-          "halal": 222.6,
-          "index": 159.75
+          "halal": 220.46,
+          "index": 159.1
         },
         {
           "date": "2025-12-19",
-          "halal": 223.89,
-          "index": 160.64
+          "halal": 221.78,
+          "index": 159.99
         },
         {
           "date": "2025-12-26",
-          "halal": 227.26,
-          "index": 162.63
+          "halal": 225.06,
+          "index": 161.97
         },
         {
           "date": "2026-01-02",
-          "halal": 225.8,
-          "index": 159.83
+          "halal": 223.66,
+          "index": 159.17
         },
         {
           "date": "2026-01-09",
-          "halal": 226.35,
-          "index": 163.35
+          "halal": 224.5,
+          "index": 162.68
         },
         {
           "date": "2026-01-16",
-          "halal": 227.46,
-          "index": 161.95
+          "halal": 225.72,
+          "index": 161.29
         },
         {
           "date": "2026-01-23",
-          "halal": 227.21,
-          "index": 162.33
+          "halal": 225.65,
+          "index": 161.66
         },
         {
           "date": "2026-01-30",
-          "halal": 230.45,
-          "index": 162.11
+          "halal": 228.78,
+          "index": 161.44
         },
         {
           "date": "2026-02-06",
-          "halal": 232.38,
-          "index": 158.92
+          "halal": 230.5,
+          "index": 158.27
         },
         {
           "date": "2026-02-13",
-          "halal": 227.33,
-          "index": 156.91
+          "halal": 225.78,
+          "index": 156.26
         },
         {
           "date": "2026-02-20",
-          "halal": 231.51,
-          "index": 158.7
+          "halal": 229.64,
+          "index": 158.05
         },
         {
           "date": "2026-02-27",
-          "halal": 227.71,
-          "index": 158.31
+          "halal": 226.0,
+          "index": 157.66
         },
         {
           "date": "2026-03-06",
-          "halal": 223.05,
-          "index": 156.34
+          "halal": 221.42,
+          "index": 155.7
         },
         {
           "date": "2026-03-13",
-          "halal": 222.44,
-          "index": 154.77
+          "halal": 221.03,
+          "index": 154.14
         },
         {
           "date": "2026-03-20",
-          "halal": 218.44,
-          "index": 151.73
+          "halal": 217.12,
+          "index": 151.11
         },
         {
           "date": "2026-03-27",
-          "halal": 213.89,
-          "index": 146.84
+          "halal": 212.37,
+          "index": 146.24
         },
         {
           "date": "2026-04-03",
-          "halal": 222.18,
-          "index": 152.68
+          "halal": 220.68,
+          "index": 152.06
         },
         {
           "date": "2026-04-10",
-          "halal": 233.57,
-          "index": 159.49
+          "halal": 232.06,
+          "index": 158.84
         },
         {
           "date": "2026-04-17",
-          "halal": 248.9,
-          "index": 169.35
+          "halal": 247.44,
+          "index": 168.66
         },
         {
           "date": "2026-04-24",
-          "halal": 257.03,
-          "index": 173.28
+          "halal": 255.77,
+          "index": 172.57
         },
         {
           "date": "2026-05-01",
-          "halal": 260.17,
-          "index": 175.96
+          "halal": 259.18,
+          "index": 175.24
         },
         {
           "date": "2026-05-08",
-          "halal": 279.98,
-          "index": 185.64
+          "halal": 279.57,
+          "index": 184.88
         },
         {
           "date": "2026-05-15",
-          "halal": 282.82,
-          "index": 185.04
+          "halal": 282.55,
+          "index": 184.28
         },
         {
           "date": "2026-05-22",
-          "halal": 288.84,
-          "index": 187.28
+          "halal": 288.91,
+          "index": 186.52
         },
         {
           "date": "2026-05-29",
-          "halal": 296.43,
-          "index": 192.7
+          "halal": 297.21,
+          "index": 191.91
         },
         {
           "date": "2026-06-05",
-          "halal": 285.34,
-          "index": 184.03
+          "halal": 285.92,
+          "index": 183.27
         },
         {
           "date": "2026-06-12",
-          "halal": 289.78,
-          "index": 188.28
+          "halal": 290.92,
+          "index": 187.5
         },
         {
           "date": "2026-06-19",
-          "halal": 298.82,
-          "index": 193.31
+          "halal": 300.18,
+          "index": 192.52
         },
         {
           "date": "2026-06-26",
-          "halal": 284.6,
-          "index": 184.61
+          "halal": 286.41,
+          "index": 183.85
         },
         {
           "date": "2026-07-03",
-          "halal": 291.63,
-          "index": 186.2
+          "halal": 293.22,
+          "index": 185.44
         },
         {
           "date": "2026-07-10",
-          "halal": 301.83,
-          "index": 189.57
+          "halal": 303.18,
+          "index": 188.79
         },
         {
           "date": "2026-07-17",
-          "halal": 294.34,
-          "index": 181.69
+          "halal": 295.41,
+          "index": 180.94
         },
         {
           "date": "2026-07-24",
-          "halal": 292.09,
-          "index": 178.79
+          "halal": 292.97,
+          "index": 178.05
         },
         {
           "date": "2026-07-31",
-          "halal": 284.19,
-          "index": 179.77
+          "halal": 285.25,
+          "index": 179.03
         },
         {
           "date": "2026-08-07",
-          "halal": 301.06,
-          "index": 188.92
+          "halal": 302.1,
+          "index": 188.15
         },
         {
           "date": "2026-08-14",
-          "halal": 302.06,
-          "index": 191.02
+          "halal": 303.41,
+          "index": 190.24
         },
         {
           "date": "2026-08-21",
-          "halal": 297.19,
-          "index": 186.42
+          "halal": 298.39,
+          "index": 185.65
         },
         {
           "date": "2026-08-28",
-          "halal": 298.85,
-          "index": 187.2
+          "halal": 299.97,
+          "index": 186.43
         },
         {
           "date": "2026-09-04",
-          "halal": 302.24,
-          "index": 187.86
+          "halal": 303.12,
+          "index": 187.09
         },
         {
           "date": "2026-09-11",
-          "halal": 302.36,
-          "index": 186.79
+          "halal": 303.37,
+          "index": 186.03
         },
         {
           "date": "2026-09-18",
-          "halal": 305.93,
-          "index": 188.51
+          "halal": 307.21,
+          "index": 187.74
         },
         {
           "date": "2026-09-25",
-          "halal": 314.36,
-          "index": 194.74
+          "halal": 315.86,
+          "index": 193.94
         },
         {
           "date": "2026-10-02",
-          "halal": 317.1,
-          "index": 196.06
+          "halal": 318.77,
+          "index": 195.26
         },
         {
           "date": "2026-10-09",
-          "halal": 316.65,
-          "index": 196.51
+          "halal": 318.45,
+          "index": 195.7
         },
         {
           "date": "2026-10-16",
-          "halal": 300.99,
-          "index": 185.66
+          "halal": 301.87,
+          "index": 184.9
         },
         {
           "date": "2026-10-23",
-          "halal": 301.83,
-          "index": 184.25
+          "halal": 302.97,
+          "index": 183.49
         },
         {
           "date": "2026-10-30",
-          "halal": 301.1,
-          "index": 180.61
+          "halal": 302.27,
+          "index": 179.87
         },
         {
           "date": "2026-11-06",
-          "halal": 280.35,
-          "index": 171.61
+          "halal": 280.72,
+          "index": 170.91
         },
         {
           "date": "2026-11-13",
-          "halal": 289.81,
-          "index": 177.84
+          "halal": 291.2,
+          "index": 177.11
         },
         {
           "date": "2026-11-20",
-          "halal": 255.61,
-          "index": 159.15
+          "halal": 257.24,
+          "index": 158.5
         },
         {
           "date": "2026-11-27",
-          "halal": 279.55,
-          "index": 170.28
+          "halal": 280.85,
+          "index": 169.58
+        },
+        {
+          "date": "2026-12-04",
+          "halal": 281.58,
+          "index": 170.47
         }
       ]
     },
     "5y": {
-      "start_date": "2021-12-03",
-      "end_date": "2026-11-27",
+      "start_date": "2021-12-10",
+      "end_date": "2026-12-04",
       "data_points": 261,
       "available_tickers": 66,
       "total_tickers": 66,
-      "halal_return_pct": 240.88,
-      "index_return_pct": 70.32,
-      "outperformance_pct": 170.56,
+      "halal_return_pct": 238.96,
+      "index_return_pct": 69.49,
+      "outperformance_pct": 169.48,
       "series": [
         {
-          "date": "2021-12-03",
-          "halal": 96.97,
-          "index": 97.29
-        },
-        {
           "date": "2021-12-10",
-          "halal": 101.42,
-          "index": 101.06
+          "halal": 99.9,
+          "index": 100.05
         },
         {
           "date": "2021-12-17",
-          "halal": 97.45,
-          "index": 97.74
+          "halal": 96.11,
+          "index": 96.75
         },
         {
           "date": "2021-12-24",
-          "halal": 102.69,
-          "index": 100.92
+          "halal": 101.34,
+          "index": 99.9
         },
         {
           "date": "2021-12-31",
-          "halal": 102.82,
-          "index": 101.15
+          "halal": 101.47,
+          "index": 100.13
         },
         {
           "date": "2022-01-07",
-          "halal": 98.18,
-          "index": 96.58
+          "halal": 96.93,
+          "index": 95.6
         },
         {
           "date": "2022-01-14",
-          "halal": 98.44,
-          "index": 96.62
+          "halal": 97.2,
+          "index": 95.64
         },
         {
           "date": "2022-01-21",
-          "halal": 89.49,
-          "index": 89.42
+          "halal": 88.38,
+          "index": 88.52
         },
         {
           "date": "2022-01-28",
-          "halal": 88.91,
-          "index": 89.44
+          "halal": 87.74,
+          "index": 88.54
         },
         {
           "date": "2022-02-04",
-          "halal": 92.19,
-          "index": 91.02
+          "halal": 90.99,
+          "index": 90.11
         },
         {
           "date": "2022-02-11",
-          "halal": 90.33,
-          "index": 88.24
+          "halal": 89.2,
+          "index": 87.35
         },
         {
           "date": "2022-02-18",
-          "halal": 89.69,
-          "index": 86.83
+          "halal": 88.57,
+          "index": 85.95
         },
         {
           "date": "2022-02-25",
-          "halal": 90.38,
-          "index": 87.91
+          "halal": 89.33,
+          "index": 87.03
         },
         {
           "date": "2022-03-04",
-          "halal": 88.26,
-          "index": 85.76
+          "halal": 87.23,
+          "index": 84.89
         },
         {
           "date": "2022-03-11",
-          "halal": 84.41,
-          "index": 82.48
+          "halal": 83.42,
+          "index": 81.65
         },
         {
           "date": "2022-03-18",
-          "halal": 92.98,
-          "index": 89.37
+          "halal": 91.79,
+          "index": 88.46
         },
         {
           "date": "2022-03-25",
-          "halal": 96.91,
-          "index": 91.48
+          "halal": 95.65,
+          "index": 90.55
         },
         {
           "date": "2022-04-01",
-          "halal": 96.36,
-          "index": 92.11
+          "halal": 95.13,
+          "index": 91.18
         },
         {
           "date": "2022-04-08",
-          "halal": 91.17,
-          "index": 88.88
+          "halal": 90.12,
+          "index": 87.98
         },
         {
           "date": "2022-04-15",
-          "halal": 87.92,
-          "index": 86.15
+          "halal": 86.99,
+          "index": 85.28
         },
         {
           "date": "2022-04-22",
-          "halal": 85.53,
-          "index": 82.83
+          "halal": 84.67,
+          "index": 82.0
         },
         {
           "date": "2022-04-29",
-          "halal": 82.06,
-          "index": 79.74
+          "halal": 81.24,
+          "index": 78.94
         },
         {
           "date": "2022-05-06",
-          "halal": 82.34,
-          "index": 78.72
+          "halal": 81.48,
+          "index": 77.93
         },
         {
           "date": "2022-05-13",
-          "halal": 79.61,
-          "index": 76.86
+          "halal": 78.87,
+          "index": 76.09
         },
         {
           "date": "2022-05-20",
-          "halal": 75.39,
-          "index": 73.49
+          "halal": 74.7,
+          "index": 72.75
         },
         {
           "date": "2022-05-27",
-          "halal": 82.28,
-          "index": 78.69
+          "halal": 81.49,
+          "index": 77.89
         },
         {
           "date": "2022-06-03",
-          "halal": 80.42,
-          "index": 77.95
+          "halal": 79.63,
+          "index": 77.16
         },
         {
           "date": "2022-06-10",
-          "halal": 75.49,
-          "index": 73.53
+          "halal": 74.8,
+          "index": 72.79
         },
         {
           "date": "2022-06-17",
-          "halal": 70.84,
-          "index": 69.93
+          "halal": 70.16,
+          "index": 69.22
         },
         {
           "date": "2022-06-24",
-          "halal": 76.1,
-          "index": 75.14
+          "halal": 75.35,
+          "index": 74.38
         },
         {
           "date": "2022-07-01",
-          "halal": 70.81,
-          "index": 71.96
+          "halal": 70.18,
+          "index": 71.23
         },
         {
           "date": "2022-07-08",
-          "halal": 75.16,
-          "index": 75.33
+          "halal": 74.47,
+          "index": 74.57
         },
         {
           "date": "2022-07-15",
-          "halal": 75.42,
-          "index": 74.44
+          "halal": 74.71,
+          "index": 73.69
         },
         {
           "date": "2022-07-22",
-          "halal": 79.56,
-          "index": 77.02
+          "halal": 78.73,
+          "index": 76.25
         },
         {
           "date": "2022-07-29",
-          "halal": 83.31,
-          "index": 80.46
+          "halal": 82.4,
+          "index": 79.65
         },
         {
           "date": "2022-08-05",
-          "halal": 85.32,
-          "index": 82.06
+          "halal": 84.34,
+          "index": 81.24
         },
         {
           "date": "2022-08-12",
-          "halal": 87.13,
-          "index": 84.27
+          "halal": 86.17,
+          "index": 83.42
         },
         {
           "date": "2022-08-19",
-          "halal": 84.89,
-          "index": 82.35
+          "halal": 83.96,
+          "index": 81.52
         },
         {
           "date": "2022-08-26",
-          "halal": 80.59,
-          "index": 78.41
+          "halal": 79.81,
+          "index": 77.62
         },
         {
           "date": "2022-09-02",
-          "halal": 75.03,
-          "index": 75.28
+          "halal": 74.41,
+          "index": 74.52
         },
         {
           "date": "2022-09-09",
-          "halal": 78.44,
-          "index": 78.32
+          "halal": 77.83,
+          "index": 77.53
         },
         {
           "date": "2022-09-16",
-          "halal": 74.21,
-          "index": 73.79
+          "halal": 73.63,
+          "index": 73.05
         },
         {
           "date": "2022-09-23",
-          "halal": 70.9,
-          "index": 70.4
+          "halal": 70.28,
+          "index": 69.69
         },
         {
           "date": "2022-09-30",
-          "halal": 67.96,
-          "index": 68.29
+          "halal": 67.42,
+          "index": 67.6
         },
         {
           "date": "2022-10-07",
-          "halal": 68.06,
-          "index": 68.76
+          "halal": 67.52,
+          "index": 68.06
         },
         {
           "date": "2022-10-14",
-          "halal": 64.94,
-          "index": 66.62
+          "halal": 64.4,
+          "index": 65.95
         },
         {
           "date": "2022-10-21",
-          "halal": 69.64,
-          "index": 70.37
+          "halal": 69.02,
+          "index": 69.66
         },
         {
           "date": "2022-10-28",
-          "halal": 74.14,
-          "index": 71.85
+          "halal": 73.4,
+          "index": 71.13
         },
         {
           "date": "2022-11-04",
-          "halal": 71.09,
-          "index": 67.63
+          "halal": 70.32,
+          "index": 66.95
         },
         {
           "date": "2022-11-11",
-          "halal": 77.93,
-          "index": 73.58
+          "halal": 77.06,
+          "index": 72.83
         },
         {
           "date": "2022-11-18",
-          "halal": 76.55,
-          "index": 72.77
+          "halal": 75.71,
+          "index": 72.04
         },
         {
           "date": "2022-11-25",
-          "halal": 77.47,
-          "index": 73.31
+          "halal": 76.59,
+          "index": 72.57
         },
         {
           "date": "2022-12-02",
-          "halal": 78.68,
-          "index": 74.75
+          "halal": 77.72,
+          "index": 74.0
         },
         {
           "date": "2022-12-09",
-          "halal": 76.62,
-          "index": 72.06
+          "halal": 75.63,
+          "index": 71.34
         },
         {
           "date": "2022-12-16",
-          "halal": 73.41,
-          "index": 70.07
+          "halal": 72.45,
+          "index": 69.37
         },
         {
           "date": "2022-12-23",
-          "halal": 70.17,
-          "index": 68.48
+          "halal": 69.24,
+          "index": 67.79
         },
         {
           "date": "2022-12-30",
-          "halal": 69.6,
-          "index": 68.2
+          "halal": 68.74,
+          "index": 67.51
         },
         {
           "date": "2023-01-06",
-          "halal": 70.61,
-          "index": 68.85
+          "halal": 69.73,
+          "index": 68.15
         },
         {
           "date": "2023-01-13",
-          "halal": 74.52,
-          "index": 71.96
+          "halal": 73.5,
+          "index": 71.24
         },
         {
           "date": "2023-01-20",
-          "halal": 76.07,
-          "index": 72.4
+          "halal": 74.99,
+          "index": 71.67
         },
         {
           "date": "2023-01-27",
-          "halal": 82.35,
-          "index": 75.88
+          "halal": 81.16,
+          "index": 75.11
         },
         {
           "date": "2023-02-03",
-          "halal": 85.61,
-          "index": 78.42
+          "halal": 84.34,
+          "index": 77.63
         },
         {
           "date": "2023-02-10",
-          "halal": 84.76,
-          "index": 76.76
+          "halal": 83.5,
+          "index": 75.99
         },
         {
           "date": "2023-02-17",
-          "halal": 85.47,
-          "index": 77.13
+          "halal": 84.21,
+          "index": 76.36
         },
         {
           "date": "2023-02-24",
-          "halal": 84.62,
-          "index": 74.75
+          "halal": 83.3,
+          "index": 74.0
         },
         {
           "date": "2023-03-03",
-          "halal": 87.11,
-          "index": 76.75
+          "halal": 85.75,
+          "index": 75.98
         },
         {
           "date": "2023-03-10",
-          "halal": 83.95,
-          "index": 73.9
+          "halal": 82.64,
+          "index": 73.16
         },
         {
           "date": "2023-03-17",
-          "halal": 88.57,
-          "index": 78.21
+          "halal": 87.11,
+          "index": 77.42
         },
         {
           "date": "2023-03-24",
-          "halal": 91.13,
-          "index": 79.75
+          "halal": 89.61,
+          "index": 78.94
         },
         {
           "date": "2023-03-31",
-          "halal": 94.45,
-          "index": 82.32
+          "halal": 92.86,
+          "index": 81.49
         },
         {
           "date": "2023-04-07",
-          "halal": 91.85,
-          "index": 81.59
+          "halal": 90.25,
+          "index": 80.76
         },
         {
           "date": "2023-04-14",
-          "halal": 92.25,
-          "index": 81.72
+          "halal": 90.71,
+          "index": 80.9
         },
         {
           "date": "2023-04-21",
-          "halal": 91.36,
-          "index": 81.22
+          "halal": 89.73,
+          "index": 80.4
         },
         {
           "date": "2023-04-28",
-          "halal": 92.34,
-          "index": 82.74
+          "halal": 90.63,
+          "index": 81.91
         },
         {
           "date": "2023-05-05",
-          "halal": 93.74,
-          "index": 82.83
+          "halal": 91.94,
+          "index": 81.99
         },
         {
           "date": "2023-05-12",
-          "halal": 93.49,
-          "index": 83.38
+          "halal": 91.77,
+          "index": 82.54
         },
         {
           "date": "2023-05-19",
-          "halal": 98.53,
-          "index": 86.32
+          "halal": 96.73,
+          "index": 85.45
         },
         {
           "date": "2023-05-26",
-          "halal": 106.41,
-          "index": 89.37
+          "halal": 104.36,
+          "index": 88.47
         },
         {
           "date": "2023-06-02",
-          "halal": 108.11,
-          "index": 90.97
+          "halal": 105.95,
+          "index": 90.06
         },
         {
           "date": "2023-06-09",
-          "halal": 108.93,
-          "index": 90.94
+          "halal": 106.8,
+          "index": 90.02
         },
         {
           "date": "2023-06-16",
-          "halal": 114.17,
-          "index": 94.38
+          "halal": 111.9,
+          "index": 93.43
         },
         {
           "date": "2023-06-23",
-          "halal": 112.21,
-          "index": 93.13
+          "halal": 109.88,
+          "index": 92.19
         },
         {
           "date": "2023-06-30",
-          "halal": 115.12,
-          "index": 94.89
+          "halal": 112.75,
+          "index": 93.94
         },
         {
           "date": "2023-07-07",
-          "halal": 113.74,
-          "index": 94.08
+          "halal": 111.36,
+          "index": 93.13
         },
         {
           "date": "2023-07-14",
-          "halal": 117.71,
-          "index": 97.37
+          "halal": 115.2,
+          "index": 96.39
         },
         {
           "date": "2023-07-21",
-          "halal": 116.73,
-          "index": 96.49
+          "halal": 114.27,
+          "index": 95.52
         },
         {
           "date": "2023-07-28",
-          "halal": 120.15,
-          "index": 98.5
+          "halal": 117.61,
+          "index": 97.51
         },
         {
           "date": "2023-08-04",
-          "halal": 115.16,
-          "index": 95.57
+          "halal": 112.75,
+          "index": 94.6
         },
         {
           "date": "2023-08-11",
-          "halal": 111.09,
-          "index": 94.08
+          "halal": 108.84,
+          "index": 93.13
         },
         {
           "date": "2023-08-18",
-          "halal": 109.85,
-          "index": 91.99
+          "halal": 107.51,
+          "index": 91.07
         },
         {
           "date": "2023-08-25",
-          "halal": 113.33,
-          "index": 93.51
+          "halal": 110.88,
+          "index": 92.56
         },
         {
           "date": "2023-09-01",
-          "halal": 119.03,
-          "index": 96.99
+          "halal": 116.47,
+          "index": 96.01
         },
         {
           "date": "2023-09-08",
-          "halal": 115.08,
-          "index": 95.7
+          "halal": 112.77,
+          "index": 94.74
         },
         {
           "date": "2023-09-15",
-          "halal": 113.79,
-          "index": 95.25
+          "halal": 111.55,
+          "index": 94.29
         },
         {
           "date": "2023-09-22",
-          "halal": 110.11,
-          "index": 92.07
+          "halal": 107.94,
+          "index": 91.14
         },
         {
           "date": "2023-09-29",
-          "halal": 111.11,
-          "index": 92.16
+          "halal": 108.92,
+          "index": 91.23
         },
         {
           "date": "2023-10-06",
-          "halal": 114.21,
-          "index": 93.82
+          "halal": 111.93,
+          "index": 92.87
         },
         {
           "date": "2023-10-13",
-          "halal": 114.46,
-          "index": 93.97
+          "halal": 112.21,
+          "index": 93.02
         },
         {
           "date": "2023-10-20",
-          "halal": 108.65,
-          "index": 91.22
+          "halal": 106.54,
+          "index": 90.3
         },
         {
           "date": "2023-10-27",
-          "halal": 106.14,
-          "index": 88.83
+          "halal": 104.06,
+          "index": 87.93
         },
         {
           "date": "2023-11-03",
-          "halal": 114.21,
-          "index": 94.59
+          "halal": 111.9,
+          "index": 93.64
         },
         {
           "date": "2023-11-10",
-          "halal": 118.94,
-          "index": 97.34
+          "halal": 116.45,
+          "index": 96.36
         },
         {
           "date": "2023-11-17",
-          "halal": 122.18,
-          "index": 99.31
+          "halal": 119.62,
+          "index": 98.3
         },
         {
           "date": "2023-11-24",
-          "halal": 122.32,
-          "index": 100.2
+          "halal": 119.83,
+          "index": 99.19
         },
         {
           "date": "2023-12-01",
-          "halal": 122.4,
-          "index": 100.31
+          "halal": 120.01,
+          "index": 99.3
         },
         {
           "date": "2023-12-08",
-          "halal": 123.96,
-          "index": 100.88
+          "halal": 121.51,
+          "index": 99.87
         },
         {
           "date": "2023-12-15",
-          "halal": 130.12,
-          "index": 104.27
+          "halal": 127.7,
+          "index": 103.22
         },
         {
           "date": "2023-12-22",
-          "halal": 129.94,
-          "index": 105.26
+          "halal": 127.57,
+          "index": 104.2
         },
         {
           "date": "2023-12-29",
-          "halal": 130.4,
-          "index": 105.61
+          "halal": 128.0,
+          "index": 104.55
         },
         {
           "date": "2024-01-05",
-          "halal": 125.35,
-          "index": 102.32
+          "halal": 123.03,
+          "index": 101.29
         },
         {
           "date": "2024-01-12",
-          "halal": 129.96,
-          "index": 105.62
+          "halal": 127.5,
+          "index": 104.56
         },
         {
           "date": "2024-01-19",
-          "halal": 136.24,
-          "index": 108.62
+          "halal": 133.6,
+          "index": 107.52
         },
         {
           "date": "2024-01-26",
-          "halal": 135.83,
-          "index": 109.3
+          "halal": 133.15,
+          "index": 108.2
         },
         {
           "date": "2024-02-02",
-          "halal": 137.2,
-          "index": 110.64
+          "halal": 134.39,
+          "index": 109.52
         },
         {
           "date": "2024-02-09",
-          "halal": 142.82,
-          "index": 112.71
+          "halal": 139.76,
+          "index": 111.58
         },
         {
           "date": "2024-02-16",
-          "halal": 141.11,
-          "index": 111.04
+          "halal": 138.04,
+          "index": 109.92
         },
         {
           "date": "2024-02-23",
-          "halal": 143.88,
-          "index": 112.64
+          "halal": 140.49,
+          "index": 111.51
         },
         {
           "date": "2024-03-01",
-          "halal": 148.88,
-          "index": 114.92
+          "halal": 145.51,
+          "index": 113.76
         },
         {
           "date": "2024-03-08",
-          "halal": 146.33,
-          "index": 113.22
+          "halal": 142.86,
+          "index": 112.08
         },
         {
           "date": "2024-03-15",
-          "halal": 143.94,
-          "index": 111.9
+          "halal": 140.37,
+          "index": 110.78
         },
         {
           "date": "2024-03-22",
-          "halal": 149.22,
-          "index": 115.27
+          "halal": 145.57,
+          "index": 114.11
         },
         {
           "date": "2024-03-29",
-          "halal": 148.66,
-          "index": 114.66
+          "halal": 145.15,
+          "index": 113.5
         },
         {
           "date": "2024-04-05",
-          "halal": 145.91,
-          "index": 113.74
+          "halal": 142.49,
+          "index": 112.6
         },
         {
           "date": "2024-04-12",
-          "halal": 146.74,
-          "index": 113.18
+          "halal": 143.23,
+          "index": 112.03
         },
         {
           "date": "2024-04-19",
-          "halal": 134.39,
-          "index": 107.08
+          "halal": 131.29,
+          "index": 106.0
         },
         {
           "date": "2024-04-26",
-          "halal": 144.02,
-          "index": 111.3
+          "halal": 140.6,
+          "index": 110.18
         },
         {
           "date": "2024-05-03",
-          "halal": 147.66,
-          "index": 112.45
+          "halal": 144.04,
+          "index": 111.32
         },
         {
           "date": "2024-05-10",
-          "halal": 148.72,
-          "index": 114.15
+          "halal": 145.09,
+          "index": 113.0
         },
         {
           "date": "2024-05-17",
-          "halal": 153.84,
-          "index": 116.66
+          "halal": 150.13,
+          "index": 115.48
         },
         {
           "date": "2024-05-24",
-          "halal": 158.9,
-          "index": 118.26
+          "halal": 154.8,
+          "index": 117.07
         },
         {
           "date": "2024-05-31",
-          "halal": 158.33,
-          "index": 116.39
+          "halal": 154.03,
+          "index": 115.21
         },
         {
           "date": "2024-06-07",
-          "halal": 164.17,
-          "index": 119.55
+          "halal": 159.56,
+          "index": 118.35
         },
         {
           "date": "2024-06-14",
-          "halal": 174.43,
-          "index": 123.74
+          "halal": 169.39,
+          "index": 122.49
         },
         {
           "date": "2024-06-21",
-          "halal": 172.83,
-          "index": 124.0
+          "halal": 167.97,
+          "index": 122.75
         },
         {
           "date": "2024-06-28",
-          "halal": 173.22,
-          "index": 123.92
+          "halal": 168.43,
+          "index": 122.67
         },
         {
           "date": "2024-07-05",
-          "halal": 182.52,
-          "index": 128.33
+          "halal": 177.47,
+          "index": 127.03
         },
         {
           "date": "2024-07-12",
-          "halal": 185.36,
-          "index": 127.98
+          "halal": 180.16,
+          "index": 126.69
         },
         {
           "date": "2024-07-19",
-          "halal": 174.78,
-          "index": 122.92
+          "halal": 169.78,
+          "index": 121.68
         },
         {
           "date": "2024-07-26",
-          "halal": 169.1,
-          "index": 119.74
+          "halal": 164.23,
+          "index": 118.54
         },
         {
           "date": "2024-08-02",
-          "halal": 161.68,
-          "index": 116.07
+          "halal": 156.8,
+          "index": 114.9
         },
         {
           "date": "2024-08-09",
-          "halal": 162.0,
-          "index": 116.5
+          "halal": 157.32,
+          "index": 115.32
         },
         {
           "date": "2024-08-16",
-          "halal": 176.11,
-          "index": 122.86
+          "halal": 170.9,
+          "index": 121.62
         },
         {
           "date": "2024-08-23",
-          "halal": 178.73,
-          "index": 124.15
+          "halal": 173.4,
+          "index": 122.9
         },
         {
           "date": "2024-08-30",
-          "halal": 175.93,
-          "index": 123.18
+          "halal": 170.82,
+          "index": 121.94
         },
         {
           "date": "2024-09-06",
-          "halal": 162.14,
-          "index": 116.05
+          "halal": 157.49,
+          "index": 114.88
         },
         {
           "date": "2024-09-13",
-          "halal": 174.68,
-          "index": 122.94
+          "halal": 169.55,
+          "index": 121.7
         },
         {
           "date": "2024-09-20",
-          "halal": 177.05,
-          "index": 124.78
+          "halal": 172.0,
+          "index": 123.52
         },
         {
           "date": "2024-09-27",
-          "halal": 182.28,
-          "index": 126.07
+          "halal": 177.15,
+          "index": 124.8
         },
         {
           "date": "2024-10-04",
-          "halal": 182.35,
-          "index": 126.22
+          "halal": 177.16,
+          "index": 124.95
         },
         {
           "date": "2024-10-11",
-          "halal": 185.43,
-          "index": 127.78
+          "halal": 180.06,
+          "index": 126.5
         },
         {
           "date": "2024-10-18",
-          "halal": 186.51,
-          "index": 128.07
-        },
-        {
-          "date": "2024-10-25",
-          "halal": 188.43,
-          "index": 128.29
-        },
-        {
-          "date": "2024-11-01",
-          "halal": 182.04,
-          "index": 126.25
-        },
-        {
-          "date": "2024-11-08",
-          "halal": 195.27,
-          "index": 133.17
-        },
-        {
-          "date": "2024-11-15",
-          "halal": 187.65,
-          "index": 128.61
-        },
-        {
-          "date": "2024-11-22",
-          "halal": 192.56,
-          "index": 131.0
-        },
-        {
-          "date": "2024-11-29",
-          "halal": 192.94,
-          "index": 132.03
-        },
-        {
-          "date": "2024-12-06",
-          "halal": 198.96,
-          "index": 136.36
-        },
-        {
-          "date": "2024-12-13",
-          "halal": 202.19,
-          "index": 137.41
-        },
-        {
-          "date": "2024-12-20",
-          "halal": 198.99,
-          "index": 134.34
-        },
-        {
-          "date": "2024-12-27",
-          "halal": 202.5,
-          "index": 135.56
-        },
-        {
-          "date": "2025-01-03",
-          "halal": 201.19,
-          "index": 134.53
-        },
-        {
-          "date": "2025-01-10",
-          "halal": 196.17,
-          "index": 131.58
-        },
-        {
-          "date": "2025-01-17",
-          "halal": 201.06,
-          "index": 135.35
-        },
-        {
-          "date": "2025-01-24",
-          "halal": 201.21,
-          "index": 137.4
-        },
-        {
-          "date": "2025-01-31",
-          "halal": 196.04,
-          "index": 135.49
-        },
-        {
-          "date": "2025-02-07",
-          "halal": 195.79,
-          "index": 135.66
-        },
-        {
-          "date": "2025-02-14",
-          "halal": 204.98,
-          "index": 139.61
-        },
-        {
-          "date": "2025-02-21",
-          "halal": 201.94,
-          "index": 136.48
-        },
-        {
-          "date": "2025-02-28",
-          "halal": 192.64,
-          "index": 131.83
-        },
-        {
-          "date": "2025-03-07",
-          "halal": 184.86,
-          "index": 127.58
-        },
-        {
-          "date": "2025-03-14",
-          "halal": 181.14,
-          "index": 124.43
-        },
-        {
-          "date": "2025-03-21",
-          "halal": 181.22,
-          "index": 124.74
-        },
-        {
-          "date": "2025-03-28",
-          "halal": 176.02,
-          "index": 121.84
-        },
-        {
-          "date": "2025-04-04",
-          "halal": 153.26,
-          "index": 109.81
-        },
-        {
-          "date": "2025-04-11",
-          "halal": 167.89,
-          "index": 118.06
-        },
-        {
-          "date": "2025-04-18",
-          "halal": 162.72,
-          "index": 115.38
-        },
-        {
-          "date": "2025-04-25",
-          "halal": 176.6,
-          "index": 122.78
-        },
-        {
-          "date": "2025-05-02",
-          "halal": 179.88,
-          "index": 127.0
-        },
-        {
-          "date": "2025-05-09",
-          "halal": 180.08,
+          "halal": 181.0,
           "index": 126.78
         },
         {
+          "date": "2024-10-25",
+          "halal": 182.83,
+          "index": 127.0
+        },
+        {
+          "date": "2024-11-01",
+          "halal": 176.64,
+          "index": 124.97
+        },
+        {
+          "date": "2024-11-08",
+          "halal": 189.65,
+          "index": 131.82
+        },
+        {
+          "date": "2024-11-15",
+          "halal": 182.12,
+          "index": 127.32
+        },
+        {
+          "date": "2024-11-22",
+          "halal": 186.99,
+          "index": 129.68
+        },
+        {
+          "date": "2024-11-29",
+          "halal": 187.32,
+          "index": 130.69
+        },
+        {
+          "date": "2024-12-06",
+          "halal": 193.23,
+          "index": 134.99
+        },
+        {
+          "date": "2024-12-13",
+          "halal": 196.53,
+          "index": 136.03
+        },
+        {
+          "date": "2024-12-20",
+          "halal": 193.16,
+          "index": 132.98
+        },
+        {
+          "date": "2024-12-27",
+          "halal": 196.57,
+          "index": 134.2
+        },
+        {
+          "date": "2025-01-03",
+          "halal": 195.23,
+          "index": 133.18
+        },
+        {
+          "date": "2025-01-10",
+          "halal": 190.52,
+          "index": 130.25
+        },
+        {
+          "date": "2025-01-17",
+          "halal": 195.47,
+          "index": 133.99
+        },
+        {
+          "date": "2025-01-24",
+          "halal": 195.64,
+          "index": 136.01
+        },
+        {
+          "date": "2025-01-31",
+          "halal": 190.76,
+          "index": 134.13
+        },
+        {
+          "date": "2025-02-07",
+          "halal": 190.43,
+          "index": 134.29
+        },
+        {
+          "date": "2025-02-14",
+          "halal": 199.27,
+          "index": 138.2
+        },
+        {
+          "date": "2025-02-21",
+          "halal": 196.28,
+          "index": 135.1
+        },
+        {
+          "date": "2025-02-28",
+          "halal": 187.24,
+          "index": 130.5
+        },
+        {
+          "date": "2025-03-07",
+          "halal": 179.7,
+          "index": 126.3
+        },
+        {
+          "date": "2025-03-14",
+          "halal": 176.14,
+          "index": 123.18
+        },
+        {
+          "date": "2025-03-21",
+          "halal": 176.26,
+          "index": 123.48
+        },
+        {
+          "date": "2025-03-28",
+          "halal": 171.22,
+          "index": 120.61
+        },
+        {
+          "date": "2025-04-04",
+          "halal": 148.99,
+          "index": 108.71
+        },
+        {
+          "date": "2025-04-11",
+          "halal": 163.14,
+          "index": 116.87
+        },
+        {
+          "date": "2025-04-18",
+          "halal": 158.23,
+          "index": 114.22
+        },
+        {
+          "date": "2025-04-25",
+          "halal": 171.82,
+          "index": 121.54
+        },
+        {
+          "date": "2025-05-02",
+          "halal": 175.1,
+          "index": 125.72
+        },
+        {
+          "date": "2025-05-09",
+          "halal": 175.33,
+          "index": 125.5
+        },
+        {
           "date": "2025-05-16",
-          "halal": 197.9,
-          "index": 135.49
+          "halal": 192.6,
+          "index": 134.13
         },
         {
           "date": "2025-05-23",
-          "halal": 190.17,
-          "index": 132.31
+          "halal": 185.19,
+          "index": 130.97
         },
         {
           "date": "2025-05-30",
-          "halal": 194.35,
-          "index": 134.87
+          "halal": 189.22,
+          "index": 133.51
         },
         {
           "date": "2025-06-06",
-          "halal": 198.4,
-          "index": 137.68
+          "halal": 193.2,
+          "index": 136.29
         },
         {
           "date": "2025-06-13",
-          "halal": 198.61,
-          "index": 136.91
+          "halal": 193.54,
+          "index": 135.53
         },
         {
           "date": "2025-06-20",
-          "halal": 201.68,
-          "index": 136.88
+          "halal": 196.62,
+          "index": 135.5
         },
         {
           "date": "2025-06-27",
-          "halal": 209.95,
-          "index": 142.56
+          "halal": 204.58,
+          "index": 141.12
         },
         {
           "date": "2025-07-04",
-          "halal": 214.61,
-          "index": 144.67
+          "halal": 208.99,
+          "index": 143.22
         },
         {
           "date": "2025-07-11",
-          "halal": 214.95,
-          "index": 144.15
+          "halal": 209.18,
+          "index": 142.7
         },
         {
           "date": "2025-07-18",
-          "halal": 218.06,
-          "index": 145.98
+          "halal": 212.12,
+          "index": 144.51
         },
         {
           "date": "2025-07-25",
-          "halal": 218.9,
-          "index": 147.31
+          "halal": 212.89,
+          "index": 145.83
         },
         {
           "date": "2025-08-01",
-          "halal": 212.61,
-          "index": 144.07
+          "halal": 206.65,
+          "index": 142.61
         },
         {
           "date": "2025-08-08",
-          "halal": 226.5,
-          "index": 149.44
+          "halal": 219.85,
+          "index": 147.94
         },
         {
           "date": "2025-08-15",
-          "halal": 228.06,
-          "index": 150.17
+          "halal": 221.47,
+          "index": 148.65
         },
         {
           "date": "2025-08-22",
-          "halal": 226.54,
-          "index": 148.77
+          "halal": 220.06,
+          "index": 147.27
         },
         {
           "date": "2025-08-29",
-          "halal": 226.18,
-          "index": 148.36
-        },
-        {
-          "date": "2025-09-05",
-          "halal": 229.97,
-          "index": 149.83
-        },
-        {
-          "date": "2025-09-12",
-          "halal": 237.43,
-          "index": 152.59
-        },
-        {
-          "date": "2025-09-19",
-          "halal": 245.28,
-          "index": 155.89
-        },
-        {
-          "date": "2025-09-26",
-          "halal": 248.7,
-          "index": 155.19
-        },
-        {
-          "date": "2025-10-03",
-          "halal": 256.47,
-          "index": 157.07
-        },
-        {
-          "date": "2025-10-10",
-          "halal": 249.65,
-          "index": 153.51
-        },
-        {
-          "date": "2025-10-17",
-          "halal": 258.93,
-          "index": 157.27
-        },
-        {
-          "date": "2025-10-24",
-          "halal": 265.96,
-          "index": 160.69
-        },
-        {
-          "date": "2025-10-31",
-          "halal": 275.06,
-          "index": 163.81
-        },
-        {
-          "date": "2025-11-07",
-          "halal": 266.84,
-          "index": 158.78
-        },
-        {
-          "date": "2025-11-14",
-          "halal": 267.25,
-          "index": 158.55
-        },
-        {
-          "date": "2025-11-21",
-          "halal": 257.86,
-          "index": 153.66
-        },
-        {
-          "date": "2025-11-28",
-          "halal": 271.3,
-          "index": 161.25
-        },
-        {
-          "date": "2025-12-05",
-          "halal": 276.05,
-          "index": 162.88
-        },
-        {
-          "date": "2025-12-12",
-          "halal": 271.43,
-          "index": 159.79
-        },
-        {
-          "date": "2025-12-19",
-          "halal": 273.01,
-          "index": 160.68
-        },
-        {
-          "date": "2025-12-26",
-          "halal": 277.11,
-          "index": 162.67
-        },
-        {
-          "date": "2026-01-02",
-          "halal": 275.33,
-          "index": 159.86
-        },
-        {
-          "date": "2026-01-09",
-          "halal": 276.01,
-          "index": 163.39
-        },
-        {
-          "date": "2026-01-16",
-          "halal": 277.36,
-          "index": 161.99
-        },
-        {
-          "date": "2026-01-23",
-          "halal": 277.05,
-          "index": 162.37
-        },
-        {
-          "date": "2026-01-30",
-          "halal": 281.01,
-          "index": 162.15
-        },
-        {
-          "date": "2026-02-06",
-          "halal": 283.36,
-          "index": 158.96
-        },
-        {
-          "date": "2026-02-13",
-          "halal": 277.2,
-          "index": 156.94
-        },
-        {
-          "date": "2026-02-20",
-          "halal": 282.3,
-          "index": 158.74
-        },
-        {
-          "date": "2026-02-27",
-          "halal": 277.67,
-          "index": 158.34
-        },
-        {
-          "date": "2026-03-06",
-          "halal": 271.99,
-          "index": 156.38
-        },
-        {
-          "date": "2026-03-13",
-          "halal": 271.24,
-          "index": 154.81
-        },
-        {
-          "date": "2026-03-20",
-          "halal": 266.36,
-          "index": 151.77
-        },
-        {
-          "date": "2026-03-27",
-          "halal": 260.81,
+          "halal": 219.76,
           "index": 146.87
         },
         {
+          "date": "2025-09-05",
+          "halal": 223.66,
+          "index": 148.32
+        },
+        {
+          "date": "2025-09-12",
+          "halal": 231.12,
+          "index": 151.05
+        },
+        {
+          "date": "2025-09-19",
+          "halal": 239.01,
+          "index": 154.32
+        },
+        {
+          "date": "2025-09-26",
+          "halal": 242.21,
+          "index": 153.63
+        },
+        {
+          "date": "2025-10-03",
+          "halal": 249.91,
+          "index": 155.49
+        },
+        {
+          "date": "2025-10-10",
+          "halal": 243.5,
+          "index": 151.96
+        },
+        {
+          "date": "2025-10-17",
+          "halal": 252.78,
+          "index": 155.68
+        },
+        {
+          "date": "2025-10-24",
+          "halal": 259.75,
+          "index": 159.08
+        },
+        {
+          "date": "2025-10-31",
+          "halal": 268.49,
+          "index": 162.16
+        },
+        {
+          "date": "2025-11-07",
+          "halal": 260.7,
+          "index": 157.18
+        },
+        {
+          "date": "2025-11-14",
+          "halal": 261.08,
+          "index": 156.95
+        },
+        {
+          "date": "2025-11-21",
+          "halal": 251.58,
+          "index": 152.11
+        },
+        {
+          "date": "2025-11-28",
+          "halal": 265.18,
+          "index": 159.63
+        },
+        {
+          "date": "2025-12-05",
+          "halal": 269.85,
+          "index": 161.24
+        },
+        {
+          "date": "2025-12-12",
+          "halal": 265.38,
+          "index": 158.18
+        },
+        {
+          "date": "2025-12-19",
+          "halal": 266.97,
+          "index": 159.06
+        },
+        {
+          "date": "2025-12-26",
+          "halal": 270.93,
+          "index": 161.03
+        },
+        {
+          "date": "2026-01-02",
+          "halal": 269.24,
+          "index": 158.25
+        },
+        {
+          "date": "2026-01-09",
+          "halal": 270.25,
+          "index": 161.75
+        },
+        {
+          "date": "2026-01-16",
+          "halal": 271.72,
+          "index": 160.35
+        },
+        {
+          "date": "2026-01-23",
+          "halal": 271.63,
+          "index": 160.73
+        },
+        {
+          "date": "2026-01-30",
+          "halal": 275.4,
+          "index": 160.51
+        },
+        {
+          "date": "2026-02-06",
+          "halal": 277.47,
+          "index": 157.36
+        },
+        {
+          "date": "2026-02-13",
+          "halal": 271.79,
+          "index": 155.36
+        },
+        {
+          "date": "2026-02-20",
+          "halal": 276.43,
+          "index": 157.14
+        },
+        {
+          "date": "2026-02-27",
+          "halal": 272.06,
+          "index": 156.75
+        },
+        {
+          "date": "2026-03-06",
+          "halal": 266.54,
+          "index": 154.8
+        },
+        {
+          "date": "2026-03-13",
+          "halal": 266.08,
+          "index": 153.25
+        },
+        {
+          "date": "2026-03-20",
+          "halal": 261.36,
+          "index": 150.24
+        },
+        {
+          "date": "2026-03-27",
+          "halal": 255.65,
+          "index": 145.39
+        },
+        {
           "date": "2026-04-03",
-          "halal": 270.92,
-          "index": 152.72
+          "halal": 265.65,
+          "index": 151.18
         },
         {
           "date": "2026-04-10",
-          "halal": 284.81,
-          "index": 159.53
+          "halal": 279.35,
+          "index": 157.92
         },
         {
           "date": "2026-04-17",
-          "halal": 303.51,
-          "index": 169.39
+          "halal": 297.87,
+          "index": 167.69
         },
         {
           "date": "2026-04-24",
-          "halal": 313.42,
-          "index": 173.32
+          "halal": 307.89,
+          "index": 171.57
         },
         {
           "date": "2026-05-01",
-          "halal": 317.25,
-          "index": 176.0
+          "halal": 311.99,
+          "index": 174.22
         },
         {
           "date": "2026-05-08",
-          "halal": 341.4,
-          "index": 185.68
+          "halal": 336.54,
+          "index": 183.81
         },
         {
           "date": "2026-05-15",
-          "halal": 344.86,
-          "index": 185.08
+          "halal": 340.12,
+          "index": 183.21
         },
         {
           "date": "2026-05-22",
-          "halal": 352.2,
-          "index": 187.33
+          "halal": 347.78,
+          "index": 185.44
         },
         {
           "date": "2026-05-29",
-          "halal": 361.46,
-          "index": 192.75
+          "halal": 357.77,
+          "index": 190.81
         },
         {
           "date": "2026-06-05",
-          "halal": 347.94,
-          "index": 184.07
+          "halal": 344.19,
+          "index": 182.21
         },
         {
           "date": "2026-06-12",
-          "halal": 353.36,
-          "index": 188.32
+          "halal": 350.21,
+          "index": 186.42
         },
         {
           "date": "2026-06-19",
-          "halal": 364.38,
-          "index": 193.35
+          "halal": 361.35,
+          "index": 191.4
         },
         {
           "date": "2026-06-26",
-          "halal": 347.04,
-          "index": 184.65
+          "halal": 344.77,
+          "index": 182.79
         },
         {
           "date": "2026-07-03",
-          "halal": 355.61,
-          "index": 186.24
+          "halal": 352.98,
+          "index": 184.36
         },
         {
           "date": "2026-07-10",
-          "halal": 368.05,
-          "index": 189.62
+          "halal": 364.97,
+          "index": 187.7
         },
         {
           "date": "2026-07-17",
-          "halal": 358.91,
-          "index": 181.73
+          "halal": 355.61,
+          "index": 179.9
         },
         {
           "date": "2026-07-24",
-          "halal": 356.17,
-          "index": 178.83
+          "halal": 352.67,
+          "index": 177.02
         },
         {
           "date": "2026-07-31",
-          "halal": 346.54,
-          "index": 179.81
+          "halal": 343.38,
+          "index": 178.0
         },
         {
           "date": "2026-08-07",
-          "halal": 367.11,
-          "index": 188.97
+          "halal": 363.66,
+          "index": 187.06
         },
         {
           "date": "2026-08-14",
-          "halal": 368.33,
-          "index": 191.07
+          "halal": 365.24,
+          "index": 189.14
         },
         {
           "date": "2026-08-21",
-          "halal": 362.38,
-          "index": 186.46
+          "halal": 359.2,
+          "index": 184.58
         },
         {
           "date": "2026-08-28",
-          "halal": 364.41,
-          "index": 187.24
+          "halal": 361.1,
+          "index": 185.36
         },
         {
           "date": "2026-09-04",
-          "halal": 368.54,
-          "index": 187.9
+          "halal": 364.89,
+          "index": 186.01
         },
         {
           "date": "2026-09-11",
-          "halal": 368.7,
-          "index": 186.84
+          "halal": 365.19,
+          "index": 184.95
         },
         {
           "date": "2026-09-18",
-          "halal": 373.05,
-          "index": 188.55
+          "halal": 369.81,
+          "index": 186.65
         },
         {
           "date": "2026-09-25",
-          "halal": 383.33,
-          "index": 194.78
+          "halal": 380.22,
+          "index": 192.82
         },
         {
           "date": "2026-10-02",
-          "halal": 386.67,
-          "index": 196.11
+          "halal": 383.73,
+          "index": 194.13
         },
         {
           "date": "2026-10-09",
-          "halal": 386.12,
-          "index": 196.55
+          "halal": 383.35,
+          "index": 194.57
         },
         {
           "date": "2026-10-16",
-          "halal": 367.02,
-          "index": 185.7
+          "halal": 363.39,
+          "index": 183.83
         },
         {
           "date": "2026-10-23",
-          "halal": 368.05,
-          "index": 184.29
+          "halal": 364.7,
+          "index": 182.43
         },
         {
           "date": "2026-10-30",
-          "halal": 367.16,
-          "index": 180.65
+          "halal": 363.87,
+          "index": 178.83
         },
         {
           "date": "2026-11-06",
-          "halal": 341.86,
-          "index": 171.65
+          "halal": 337.92,
+          "index": 169.92
         },
         {
           "date": "2026-11-13",
-          "halal": 353.4,
-          "index": 177.88
+          "halal": 350.54,
+          "index": 176.08
         },
         {
           "date": "2026-11-20",
-          "halal": 311.69,
-          "index": 159.19
+          "halal": 309.66,
+          "index": 157.58
         },
         {
           "date": "2026-11-27",
-          "halal": 340.88,
-          "index": 170.32
+          "halal": 338.08,
+          "index": 168.6
+        },
+        {
+          "date": "2026-12-04",
+          "halal": 338.96,
+          "index": 169.49
         }
       ]
     }
   },
   "sp500": {
     "1y": {
-      "start_date": "2025-12-05",
-      "end_date": "2026-11-27",
+      "start_date": "2025-12-12",
+      "end_date": "2026-12-04",
       "data_points": 52,
       "available_tickers": 225,
       "total_tickers": 225,
-      "halal_return_pct": 28.03,
-      "index_return_pct": 8.22,
-      "outperformance_pct": 19.81,
+      "halal_return_pct": 30.15,
+      "index_return_pct": 7.65,
+      "outperformance_pct": 22.5,
       "series": [
         {
-          "date": "2025-12-05",
-          "halal": 100.86,
-          "index": 100.8
-        },
-        {
           "date": "2025-12-12",
-          "halal": 100.27,
-          "index": 100.22
+          "halal": 99.68,
+          "index": 99.73
         },
         {
           "date": "2025-12-19",
-          "halal": 100.53,
-          "index": 100.34
+          "halal": 99.96,
+          "index": 99.85
         },
         {
           "date": "2025-12-26",
-          "halal": 101.94,
-          "index": 101.78
+          "halal": 101.36,
+          "index": 101.28
         },
         {
           "date": "2026-01-02",
-          "halal": 101.4,
-          "index": 100.72
+          "halal": 100.86,
+          "index": 100.23
         },
         {
           "date": "2026-01-09",
-          "halal": 102.05,
-          "index": 102.33
+          "halal": 101.59,
+          "index": 101.83
         },
         {
           "date": "2026-01-16",
-          "halal": 102.57,
-          "index": 101.97
+          "halal": 102.18,
+          "index": 101.47
         },
         {
           "date": "2026-01-23",
-          "halal": 102.67,
-          "index": 101.62
+          "halal": 102.32,
+          "index": 101.12
         },
         {
           "date": "2026-01-30",
-          "halal": 103.8,
-          "index": 102.02
+          "halal": 103.43,
+          "index": 101.52
         },
         {
           "date": "2026-02-06",
-          "halal": 105.75,
-          "index": 101.82
+          "halal": 105.35,
+          "index": 101.32
         },
         {
           "date": "2026-02-13",
-          "halal": 104.43,
-          "index": 100.51
+          "halal": 104.16,
+          "index": 100.02
         },
         {
           "date": "2026-02-20",
-          "halal": 105.51,
-          "index": 101.65
+          "halal": 105.15,
+          "index": 101.15
         },
         {
           "date": "2026-02-27",
-          "halal": 105.48,
-          "index": 101.14
+          "halal": 105.18,
+          "index": 100.64
         },
         {
           "date": "2026-03-06",
-          "halal": 102.74,
-          "index": 99.13
+          "halal": 102.43,
+          "index": 98.64
         },
         {
           "date": "2026-03-13",
-          "halal": 101.91,
-          "index": 97.64
+          "halal": 101.68,
+          "index": 97.16
         },
         {
           "date": "2026-03-20",
-          "halal": 100.03,
-          "index": 95.88
+          "halal": 99.85,
+          "index": 95.41
         },
         {
           "date": "2026-03-27",
-          "halal": 98.91,
-          "index": 93.74
+          "halal": 98.69,
+          "index": 93.28
         },
         {
           "date": "2026-04-03",
-          "halal": 101.91,
-          "index": 96.96
+          "halal": 101.71,
+          "index": 96.48
         },
         {
           "date": "2026-04-10",
-          "halal": 105.32,
-          "index": 100.45
+          "halal": 105.18,
+          "index": 99.96
         },
         {
           "date": "2026-04-17",
-          "halal": 110.03,
-          "index": 104.99
+          "halal": 109.93,
+          "index": 104.47
         },
         {
           "date": "2026-04-24",
           "halal": 111.65,
-          "index": 105.55
+          "index": 105.03
         },
         {
           "date": "2026-05-01",
-          "halal": 113.09,
-          "index": 106.54
+          "halal": 113.18,
+          "index": 106.02
         },
         {
           "date": "2026-05-08",
-          "halal": 117.43,
-          "index": 109.05
+          "halal": 117.66,
+          "index": 108.51
         },
         {
           "date": "2026-05-15",
-          "halal": 118.75,
-          "index": 109.28
+          "halal": 119.03,
+          "index": 108.74
         },
         {
           "date": "2026-05-22",
-          "halal": 121.15,
-          "index": 110.23
+          "halal": 121.55,
+          "index": 109.69
         },
         {
           "date": "2026-05-29",
-          "halal": 123.06,
-          "index": 111.84
+          "halal": 123.69,
+          "index": 111.29
         },
         {
           "date": "2026-06-05",
-          "halal": 120.9,
-          "index": 109.04
+          "halal": 121.48,
+          "index": 108.5
         },
         {
           "date": "2026-06-12",
-          "halal": 122.04,
-          "index": 109.66
+          "halal": 122.79,
+          "index": 109.12
         },
         {
           "date": "2026-06-19",
-          "halal": 123.38,
-          "index": 110.68
+          "halal": 124.23,
+          "index": 110.14
         },
         {
           "date": "2026-06-26",
-          "halal": 121.92,
-          "index": 108.05
+          "halal": 122.84,
+          "index": 107.52
         },
         {
           "date": "2026-07-03",
-          "halal": 124.66,
-          "index": 110.39
+          "halal": 125.51,
+          "index": 109.85
         },
         {
           "date": "2026-07-10",
-          "halal": 126.97,
-          "index": 111.9
+          "halal": 127.79,
+          "index": 111.35
         },
         {
           "date": "2026-07-17",
-          "halal": 125.57,
-          "index": 110.17
+          "halal": 126.26,
+          "index": 109.63
         },
         {
           "date": "2026-07-24",
-          "halal": 125.73,
-          "index": 109.52
+          "halal": 126.41,
+          "index": 108.98
         },
         {
           "date": "2026-07-31",
-          "halal": 124.09,
-          "index": 110.72
+          "halal": 124.82,
+          "index": 110.18
         },
         {
           "date": "2026-08-07",
-          "halal": 129.37,
-          "index": 114.61
+          "halal": 130.15,
+          "index": 114.05
         },
         {
           "date": "2026-08-14",
-          "halal": 130.36,
-          "index": 115.07
+          "halal": 131.26,
+          "index": 114.5
         },
         {
           "date": "2026-08-21",
-          "halal": 130.02,
-          "index": 113.49
+          "halal": 130.85,
+          "index": 112.94
         },
         {
           "date": "2026-08-28",
-          "halal": 130.0,
-          "index": 114.03
+          "halal": 130.78,
+          "index": 113.47
         },
         {
           "date": "2026-09-04",
-          "halal": 130.74,
-          "index": 114.16
+          "halal": 131.48,
+          "index": 113.6
         },
         {
           "date": "2026-09-11",
-          "halal": 130.25,
-          "index": 113.28
+          "halal": 131.05,
+          "index": 112.73
         },
         {
           "date": "2026-09-18",
-          "halal": 131.15,
-          "index": 113.18
+          "halal": 132.04,
+          "index": 112.62
         },
         {
           "date": "2026-09-25",
-          "halal": 133.36,
-          "index": 114.61
+          "halal": 134.35,
+          "index": 114.05
         },
         {
           "date": "2026-10-02",
-          "halal": 133.49,
-          "index": 114.36
+          "halal": 134.54,
+          "index": 113.8
         },
         {
           "date": "2026-10-09",
-          "halal": 134.96,
-          "index": 115.68
+          "halal": 136.08,
+          "index": 115.12
         },
         {
           "date": "2026-10-16",
-          "halal": 132.17,
-          "index": 113.41
+          "halal": 132.95,
+          "index": 112.85
         },
         {
           "date": "2026-10-23",
-          "halal": 132.89,
-          "index": 112.92
+          "halal": 133.71,
+          "index": 112.37
         },
         {
           "date": "2026-10-30",
-          "halal": 133.82,
-          "index": 112.29
+          "halal": 134.67,
+          "index": 111.74
         },
         {
           "date": "2026-11-06",
-          "halal": 127.33,
-          "index": 109.25
+          "halal": 127.87,
+          "index": 108.72
         },
         {
           "date": "2026-11-13",
-          "halal": 131.5,
-          "index": 112.09
+          "halal": 132.38,
+          "index": 111.54
         },
         {
           "date": "2026-11-20",
-          "halal": 119.15,
-          "index": 102.5
+          "halal": 120.0,
+          "index": 101.99
         },
         {
           "date": "2026-11-27",
-          "halal": 128.03,
-          "index": 108.22
+          "halal": 128.83,
+          "index": 107.69
+        },
+        {
+          "date": "2026-12-04",
+          "halal": 130.15,
+          "index": 107.65
         }
       ]
     },
     "3y": {
-      "start_date": "2023-12-01",
-      "end_date": "2026-11-27",
+      "start_date": "2023-12-08",
+      "end_date": "2026-12-04",
       "data_points": 157,
       "available_tickers": 225,
       "total_tickers": 225,
-      "halal_return_pct": 146.21,
-      "index_return_pct": 65.47,
-      "outperformance_pct": 80.75,
+      "halal_return_pct": 150.65,
+      "index_return_pct": 64.75,
+      "outperformance_pct": 85.89,
       "series": [
         {
-          "date": "2023-12-01",
-          "halal": 100.56,
-          "index": 100.59
-        },
-        {
           "date": "2023-12-08",
-          "halal": 101.18,
-          "index": 100.83
+          "halal": 100.72,
+          "index": 100.43
         },
         {
           "date": "2023-12-15",
-          "halal": 105.13,
-          "index": 103.25
+          "halal": 104.72,
+          "index": 102.84
         },
         {
           "date": "2023-12-22",
-          "halal": 105.49,
-          "index": 104.2
+          "halal": 105.11,
+          "index": 103.78
         },
         {
           "date": "2023-12-29",
-          "halal": 105.86,
-          "index": 104.57
+          "halal": 105.48,
+          "index": 104.15
         },
         {
           "date": "2024-01-05",
-          "halal": 103.53,
-          "index": 102.94
+          "halal": 103.16,
+          "index": 102.53
         },
         {
           "date": "2024-01-12",
-          "halal": 106.35,
-          "index": 104.87
+          "halal": 105.92,
+          "index": 104.45
         },
         {
           "date": "2024-01-19",
-          "halal": 109.2,
-          "index": 106.13
+          "halal": 108.7,
+          "index": 105.71
         },
         {
           "date": "2024-01-26",
-          "halal": 109.33,
-          "index": 107.23
+          "halal": 108.84,
+          "index": 106.8
         },
         {
           "date": "2024-02-02",
-          "halal": 110.96,
-          "index": 108.75
+          "halal": 110.42,
+          "index": 108.32
         },
         {
           "date": "2024-02-09",
-          "halal": 113.86,
-          "index": 110.26
+          "halal": 113.25,
+          "index": 109.82
         },
         {
           "date": "2024-02-16",
-          "halal": 113.59,
-          "index": 109.89
+          "halal": 112.96,
+          "index": 109.45
         },
         {
           "date": "2024-02-23",
-          "halal": 115.76,
-          "index": 111.72
+          "halal": 114.94,
+          "index": 111.28
         },
         {
           "date": "2024-03-01",
-          "halal": 118.92,
-          "index": 112.82
+          "halal": 118.2,
+          "index": 112.37
         },
         {
           "date": "2024-03-08",
-          "halal": 117.68,
-          "index": 112.58
+          "halal": 116.9,
+          "index": 112.13
         },
         {
           "date": "2024-03-15",
-          "halal": 116.65,
-          "index": 112.51
+          "halal": 115.82,
+          "index": 112.06
         },
         {
           "date": "2024-03-22",
-          "halal": 119.81,
-          "index": 115.02
+          "halal": 118.97,
+          "index": 114.56
         },
         {
           "date": "2024-03-29",
-          "halal": 120.15,
-          "index": 115.43
+          "halal": 119.4,
+          "index": 114.97
         },
         {
           "date": "2024-04-05",
-          "halal": 118.5,
-          "index": 114.41
+          "halal": 117.82,
+          "index": 113.95
         },
         {
           "date": "2024-04-12",
-          "halal": 117.63,
-          "index": 112.73
+          "halal": 116.9,
+          "index": 112.28
         },
         {
           "date": "2024-04-19",
-          "halal": 111.22,
-          "index": 109.27
+          "halal": 110.59,
+          "index": 108.83
         },
         {
           "date": "2024-04-26",
-          "halal": 116.66,
-          "index": 112.16
+          "halal": 115.96,
+          "index": 111.71
         },
         {
           "date": "2024-05-03",
-          "halal": 118.37,
-          "index": 112.83
+          "halal": 117.55,
+          "index": 112.38
         },
         {
           "date": "2024-05-10",
-          "halal": 120.2,
-          "index": 114.94
+          "halal": 119.41,
+          "index": 114.48
         },
         {
           "date": "2024-05-17",
-          "halal": 123.25,
-          "index": 116.84
+          "halal": 122.48,
+          "index": 116.37
         },
         {
           "date": "2024-05-24",
-          "halal": 124.97,
-          "index": 116.84
+          "halal": 124.11,
+          "index": 116.37
         },
         {
           "date": "2024-05-31",
-          "halal": 124.4,
-          "index": 116.38
+          "halal": 123.44,
+          "index": 115.91
         },
         {
           "date": "2024-06-07",
-          "halal": 126.97,
-          "index": 117.84
+          "halal": 125.86,
+          "index": 117.37
         },
         {
           "date": "2024-06-14",
-          "halal": 131.43,
-          "index": 119.78
+          "halal": 130.23,
+          "index": 119.3
         },
         {
           "date": "2024-06-21",
-          "halal": 131.6,
-          "index": 120.55
+          "halal": 130.45,
+          "index": 120.07
         },
         {
           "date": "2024-06-28",
-          "halal": 131.46,
-          "index": 120.48
+          "halal": 130.32,
+          "index": 120.0
         },
         {
           "date": "2024-07-05",
-          "halal": 135.43,
-          "index": 122.79
+          "halal": 134.23,
+          "index": 122.3
         },
         {
           "date": "2024-07-12",
-          "halal": 137.93,
-          "index": 123.98
+          "halal": 136.68,
+          "index": 123.48
         },
         {
           "date": "2024-07-19",
-          "halal": 133.23,
-          "index": 121.54
+          "halal": 131.97,
+          "index": 121.06
         },
         {
           "date": "2024-07-26",
-          "halal": 131.08,
-          "index": 120.53
+          "halal": 129.83,
+          "index": 120.05
         },
         {
           "date": "2024-08-02",
-          "halal": 127.59,
-          "index": 117.98
+          "halal": 126.21,
+          "index": 117.51
         },
         {
           "date": "2024-08-09",
-          "halal": 127.87,
-          "index": 118.0
+          "halal": 126.63,
+          "index": 117.53
         },
         {
           "date": "2024-08-16",
-          "halal": 135.55,
-          "index": 122.72
+          "halal": 134.17,
+          "index": 122.23
         },
         {
           "date": "2024-08-23",
-          "halal": 137.73,
-          "index": 124.45
+          "halal": 136.3,
+          "index": 123.95
         },
         {
           "date": "2024-08-30",
-          "halal": 137.26,
-          "index": 124.79
+          "halal": 135.93,
+          "index": 124.29
         },
         {
           "date": "2024-09-06",
-          "halal": 129.26,
-          "index": 119.63
+          "halal": 128.01,
+          "index": 119.15
         },
         {
           "date": "2024-09-13",
-          "halal": 136.3,
-          "index": 124.42
+          "halal": 134.95,
+          "index": 123.93
         },
         {
           "date": "2024-09-20",
-          "halal": 138.41,
-          "index": 126.19
+          "halal": 137.11,
+          "index": 125.69
         },
         {
           "date": "2024-09-27",
-          "halal": 140.77,
-          "index": 126.91
+          "halal": 139.49,
+          "index": 126.4
         },
         {
           "date": "2024-10-04",
-          "halal": 141.27,
-          "index": 127.24
+          "halal": 139.97,
+          "index": 126.73
         },
         {
           "date": "2024-10-11",
-          "halal": 143.4,
-          "index": 128.71
+          "halal": 142.05,
+          "index": 128.19
         },
         {
           "date": "2024-10-18",
-          "halal": 144.42,
-          "index": 129.82
+          "halal": 143.0,
+          "index": 129.3
         },
         {
           "date": "2024-10-25",
-          "halal": 143.77,
-          "index": 128.59
+          "halal": 142.31,
+          "index": 128.07
         },
         {
           "date": "2024-11-01",
-          "halal": 140.76,
-          "index": 126.81
+          "halal": 139.29,
+          "index": 126.3
         },
         {
           "date": "2024-11-08",
-          "halal": 148.98,
-          "index": 132.84
+          "halal": 147.57,
+          "index": 132.31
         },
         {
           "date": "2024-11-15",
-          "halal": 143.77,
-          "index": 130.08
+          "halal": 142.38,
+          "index": 129.56
         },
         {
           "date": "2024-11-22",
-          "halal": 147.5,
-          "index": 132.24
+          "halal": 146.14,
+          "index": 131.72
         },
         {
           "date": "2024-11-29",
-          "halal": 148.33,
-          "index": 133.81
+          "halal": 146.94,
+          "index": 133.27
         },
         {
           "date": "2024-12-06",
-          "halal": 150.29,
-          "index": 134.98
+          "halal": 148.92,
+          "index": 134.44
         },
         {
           "date": "2024-12-13",
-          "halal": 150.47,
-          "index": 134.18
+          "halal": 149.16,
+          "index": 133.64
         },
         {
           "date": "2024-12-20",
-          "halal": 147.61,
-          "index": 131.72
+          "halal": 146.19,
+          "index": 131.19
         },
         {
           "date": "2024-12-27",
-          "halal": 149.42,
-          "index": 132.58
+          "halal": 147.97,
+          "index": 132.05
         },
         {
           "date": "2025-01-03",
-          "halal": 148.8,
-          "index": 131.9
+          "halal": 147.38,
+          "index": 131.37
         },
         {
           "date": "2025-01-10",
-          "halal": 146.18,
-          "index": 129.34
+          "halal": 144.89,
+          "index": 128.83
         },
         {
           "date": "2025-01-17",
-          "halal": 150.0,
-          "index": 133.15
+          "halal": 148.73,
+          "index": 132.62
         },
         {
           "date": "2025-01-24",
-          "halal": 151.51,
-          "index": 135.47
+          "halal": 150.29,
+          "index": 134.92
         },
         {
           "date": "2025-01-31",
-          "halal": 149.06,
-          "index": 134.1
+          "halal": 147.86,
+          "index": 133.56
         },
         {
           "date": "2025-02-07",
-          "halal": 149.38,
-          "index": 133.86
+          "halal": 148.16,
+          "index": 133.33
         },
         {
           "date": "2025-02-14",
-          "halal": 153.41,
-          "index": 135.85
+          "halal": 152.04,
+          "index": 135.31
         },
         {
           "date": "2025-02-21",
-          "halal": 152.12,
-          "index": 133.68
+          "halal": 150.73,
+          "index": 133.14
         },
         {
           "date": "2025-02-28",
-          "halal": 148.82,
-          "index": 132.39
+          "halal": 147.45,
+          "index": 131.86
         },
         {
           "date": "2025-03-07",
-          "halal": 143.7,
-          "index": 128.32
+          "halal": 142.37,
+          "index": 127.81
         },
         {
           "date": "2025-03-14",
-          "halal": 140.78,
-          "index": 125.4
+          "halal": 139.53,
+          "index": 124.9
         },
         {
           "date": "2025-03-21",
-          "halal": 141.28,
-          "index": 126.04
+          "halal": 140.05,
+          "index": 125.54
         },
         {
           "date": "2025-03-28",
-          "halal": 138.62,
-          "index": 124.18
+          "halal": 137.36,
+          "index": 123.69
         },
         {
           "date": "2025-04-04",
-          "halal": 122.98,
-          "index": 112.92
+          "halal": 121.78,
+          "index": 112.47
         },
         {
           "date": "2025-04-11",
-          "halal": 131.11,
-          "index": 119.33
+          "halal": 129.78,
+          "index": 118.85
         },
         {
           "date": "2025-04-18",
-          "halal": 129.82,
-          "index": 117.65
+          "halal": 128.59,
+          "index": 117.18
         },
         {
           "date": "2025-04-25",
-          "halal": 137.97,
-          "index": 123.06
+          "halal": 136.74,
+          "index": 122.57
         },
         {
           "date": "2025-05-02",
-          "halal": 140.59,
-          "index": 126.66
+          "halal": 139.39,
+          "index": 126.16
         },
         {
           "date": "2025-05-09",
-          "halal": 139.97,
-          "index": 126.12
+          "halal": 138.79,
+          "index": 125.62
         },
         {
           "date": "2025-05-16",
-          "halal": 150.24,
-          "index": 132.8
+          "halal": 148.96,
+          "index": 132.27
         },
         {
           "date": "2025-05-23",
-          "halal": 145.2,
-          "index": 129.42
+          "halal": 144.02,
+          "index": 128.91
         },
         {
           "date": "2025-05-30",
-          "halal": 147.87,
-          "index": 131.72
+          "halal": 146.61,
+          "index": 131.19
         },
         {
           "date": "2025-06-06",
-          "halal": 150.72,
-          "index": 133.9
+          "halal": 149.48,
+          "index": 133.37
         },
         {
           "date": "2025-06-13",
-          "halal": 150.93,
-          "index": 133.42
+          "halal": 149.75,
+          "index": 132.89
         },
         {
           "date": "2025-06-20",
-          "halal": 151.42,
-          "index": 133.21
+          "halal": 150.28,
+          "index": 132.67
         },
         {
           "date": "2025-06-27",
-          "halal": 156.09,
-          "index": 137.83
+          "halal": 154.9,
+          "index": 137.28
         },
         {
           "date": "2025-07-04",
-          "halal": 159.82,
-          "index": 140.17
+          "halal": 158.57,
+          "index": 139.61
         },
         {
           "date": "2025-07-11",
-          "halal": 160.11,
-          "index": 139.78
+          "halal": 158.83,
+          "index": 139.22
         },
         {
           "date": "2025-07-18",
-          "halal": 160.94,
-          "index": 140.67
+          "halal": 159.62,
+          "index": 140.11
         },
         {
           "date": "2025-07-25",
-          "halal": 163.67,
-          "index": 142.8
+          "halal": 162.37,
+          "index": 142.23
         },
         {
           "date": "2025-08-01",
-          "halal": 159.33,
-          "index": 139.36
+          "halal": 157.98,
+          "index": 138.8
         },
         {
           "date": "2025-08-08",
-          "halal": 164.84,
-          "index": 142.82
+          "halal": 163.28,
+          "index": 142.25
         },
         {
           "date": "2025-08-15",
-          "halal": 167.01,
-          "index": 144.23
+          "halal": 165.51,
+          "index": 143.65
         },
         {
           "date": "2025-08-22",
-          "halal": 167.77,
-          "index": 144.64
+          "halal": 166.3,
+          "index": 144.07
         },
         {
           "date": "2025-08-29",
-          "halal": 167.79,
-          "index": 144.59
+          "halal": 166.37,
+          "index": 144.01
         },
         {
           "date": "2025-09-05",
-          "halal": 169.09,
-          "index": 145.08
+          "halal": 167.77,
+          "index": 144.5
         },
         {
           "date": "2025-09-12",
-          "halal": 172.49,
-          "index": 147.36
+          "halal": 171.25,
+          "index": 146.77
         },
         {
           "date": "2025-09-19",
-          "halal": 175.85,
-          "index": 149.18
+          "halal": 174.7,
+          "index": 148.58
         },
         {
           "date": "2025-09-26",
-          "halal": 176.97,
-          "index": 148.76
+          "halal": 175.7,
+          "index": 148.16
         },
         {
           "date": "2025-10-03",
-          "halal": 182.36,
-          "index": 150.42
+          "halal": 181.17,
+          "index": 149.82
         },
         {
           "date": "2025-10-10",
-          "halal": 178.22,
-          "index": 146.78
+          "halal": 177.17,
+          "index": 146.19
         },
         {
           "date": "2025-10-17",
-          "halal": 182.63,
-          "index": 149.33
+          "halal": 181.65,
+          "index": 148.74
         },
         {
           "date": "2025-10-24",
-          "halal": 186.9,
-          "index": 152.22
+          "halal": 185.96,
+          "index": 151.62
         },
         {
           "date": "2025-10-31",
-          "halal": 190.51,
-          "index": 153.31
+          "halal": 189.54,
+          "index": 152.69
         },
         {
           "date": "2025-11-07",
-          "halal": 187.64,
-          "index": 150.81
+          "halal": 186.8,
+          "index": 150.21
         },
         {
           "date": "2025-11-14",
-          "halal": 189.2,
-          "index": 151.03
+          "halal": 188.26,
+          "index": 150.43
         },
         {
           "date": "2025-11-21",
-          "halal": 185.21,
-          "index": 148.13
+          "halal": 184.11,
+          "index": 147.54
         },
         {
           "date": "2025-11-28",
-          "halal": 192.61,
-          "index": 153.6
+          "halal": 191.73,
+          "index": 152.99
         },
         {
           "date": "2025-12-05",
-          "halal": 193.98,
-          "index": 154.12
+          "halal": 193.13,
+          "index": 153.51
         },
         {
           "date": "2025-12-12",
-          "halal": 192.82,
-          "index": 153.24
+          "halal": 191.96,
+          "index": 152.63
         },
         {
           "date": "2025-12-19",
-          "halal": 193.33,
-          "index": 153.43
+          "halal": 192.5,
+          "index": 152.81
         },
         {
           "date": "2025-12-26",
-          "halal": 196.06,
-          "index": 155.62
+          "halal": 195.2,
+          "index": 155.0
         },
         {
           "date": "2026-01-02",
-          "halal": 195.0,
-          "index": 154.01
+          "halal": 194.23,
+          "index": 153.39
         },
         {
           "date": "2026-01-09",
-          "halal": 196.25,
-          "index": 156.47
+          "halal": 195.64,
+          "index": 155.84
         },
         {
           "date": "2026-01-16",
-          "halal": 197.25,
-          "index": 155.92
+          "halal": 196.77,
+          "index": 155.3
         },
         {
           "date": "2026-01-23",
-          "halal": 197.45,
-          "index": 155.38
+          "halal": 197.05,
+          "index": 154.75
         },
         {
           "date": "2026-01-30",
-          "halal": 199.62,
-          "index": 155.99
+          "halal": 199.18,
+          "index": 155.37
         },
         {
           "date": "2026-02-06",
-          "halal": 203.37,
-          "index": 155.69
+          "halal": 202.89,
+          "index": 155.07
         },
         {
           "date": "2026-02-13",
-          "halal": 200.83,
-          "index": 153.69
+          "halal": 200.6,
+          "index": 153.08
         },
         {
           "date": "2026-02-20",
-          "halal": 202.9,
-          "index": 155.42
+          "halal": 202.5,
+          "index": 154.8
         },
         {
           "date": "2026-02-27",
-          "halal": 202.85,
-          "index": 154.64
+          "halal": 202.56,
+          "index": 154.03
         },
         {
           "date": "2026-03-06",
-          "halal": 197.58,
-          "index": 151.58
+          "halal": 197.25,
+          "index": 150.97
         },
         {
           "date": "2026-03-13",
-          "halal": 195.99,
-          "index": 149.3
+          "halal": 195.82,
+          "index": 148.71
         },
         {
           "date": "2026-03-20",
-          "halal": 192.38,
-          "index": 146.61
+          "halal": 192.29,
+          "index": 146.02
         },
         {
           "date": "2026-03-27",
-          "halal": 190.23,
-          "index": 143.34
+          "halal": 190.06,
+          "index": 142.76
         },
         {
           "date": "2026-04-03",
-          "halal": 195.98,
-          "index": 148.25
+          "halal": 195.86,
+          "index": 147.66
         },
         {
           "date": "2026-04-10",
-          "halal": 202.54,
-          "index": 153.59
+          "halal": 202.55,
+          "index": 152.98
         },
         {
           "date": "2026-04-17",
-          "halal": 211.6,
-          "index": 160.53
+          "halal": 211.7,
+          "index": 159.89
         },
         {
           "date": "2026-04-24",
-          "halal": 214.72,
-          "index": 161.39
+          "halal": 215.01,
+          "index": 160.74
         },
         {
           "date": "2026-05-01",
-          "halal": 217.49,
-          "index": 162.9
+          "halal": 217.95,
+          "index": 162.25
         },
         {
           "date": "2026-05-08",
-          "halal": 225.83,
-          "index": 166.74
+          "halal": 226.59,
+          "index": 166.07
         },
         {
           "date": "2026-05-15",
-          "halal": 228.37,
-          "index": 167.09
+          "halal": 229.23,
+          "index": 166.42
         },
         {
           "date": "2026-05-22",
-          "halal": 232.99,
-          "index": 168.55
+          "halal": 234.08,
+          "index": 167.88
         },
         {
           "date": "2026-05-29",
-          "halal": 236.67,
-          "index": 171.0
+          "halal": 238.2,
+          "index": 170.32
         },
         {
           "date": "2026-06-05",
-          "halal": 232.51,
-          "index": 166.72
+          "halal": 233.94,
+          "index": 166.06
         },
         {
           "date": "2026-06-12",
-          "halal": 234.7,
-          "index": 167.67
+          "halal": 236.46,
+          "index": 167.0
         },
         {
           "date": "2026-06-19",
-          "halal": 237.29,
-          "index": 169.23
+          "halal": 239.23,
+          "index": 168.56
         },
         {
           "date": "2026-06-26",
-          "halal": 234.48,
-          "index": 165.21
+          "halal": 236.57,
+          "index": 164.55
         },
         {
           "date": "2026-07-03",
-          "halal": 239.73,
-          "index": 168.79
+          "halal": 241.71,
+          "index": 168.12
         },
         {
           "date": "2026-07-10",
-          "halal": 244.19,
-          "index": 171.09
+          "halal": 246.09,
+          "index": 170.41
         },
         {
           "date": "2026-07-17",
-          "halal": 241.49,
-          "index": 168.45
+          "halal": 243.15,
+          "index": 167.78
         },
         {
           "date": "2026-07-24",
-          "halal": 241.8,
-          "index": 167.46
+          "halal": 243.43,
+          "index": 166.8
         },
         {
           "date": "2026-07-31",
-          "halal": 238.64,
-          "index": 169.3
+          "halal": 240.38,
+          "index": 168.62
         },
         {
           "date": "2026-08-07",
-          "halal": 248.81,
-          "index": 175.24
+          "halal": 250.64,
+          "index": 174.54
         },
         {
           "date": "2026-08-14",
-          "halal": 250.7,
-          "index": 175.94
+          "halal": 252.77,
+          "index": 175.24
         },
         {
           "date": "2026-08-21",
-          "halal": 250.05,
-          "index": 173.54
+          "halal": 251.99,
+          "index": 172.84
         },
         {
           "date": "2026-08-28",
-          "halal": 250.0,
-          "index": 174.36
+          "halal": 251.85,
+          "index": 173.66
         },
         {
           "date": "2026-09-04",
-          "halal": 251.44,
-          "index": 174.55
+          "halal": 253.19,
+          "index": 173.85
         },
         {
           "date": "2026-09-11",
-          "halal": 250.5,
-          "index": 173.21
+          "halal": 252.38,
+          "index": 172.52
         },
         {
           "date": "2026-09-18",
-          "halal": 252.22,
-          "index": 173.05
+          "halal": 254.27,
+          "index": 172.36
         },
         {
           "date": "2026-09-25",
-          "halal": 256.48,
-          "index": 175.25
+          "halal": 258.73,
+          "index": 174.55
         },
         {
           "date": "2026-10-02",
-          "halal": 256.71,
-          "index": 174.86
+          "halal": 259.1,
+          "index": 174.16
         },
         {
           "date": "2026-10-09",
-          "halal": 259.56,
-          "index": 176.89
+          "halal": 262.06,
+          "index": 176.18
         },
         {
           "date": "2026-10-16",
-          "halal": 254.19,
-          "index": 173.41
+          "halal": 256.04,
+          "index": 172.71
         },
         {
           "date": "2026-10-23",
-          "halal": 255.57,
-          "index": 172.66
+          "halal": 257.49,
+          "index": 171.97
         },
         {
           "date": "2026-10-30",
-          "halal": 257.35,
-          "index": 171.69
+          "halal": 259.34,
+          "index": 171.01
         },
         {
           "date": "2026-11-06",
-          "halal": 244.87,
-          "index": 167.05
+          "halal": 246.25,
+          "index": 166.39
         },
         {
           "date": "2026-11-13",
-          "halal": 252.9,
-          "index": 171.39
+          "halal": 254.93,
+          "index": 170.7
         },
         {
           "date": "2026-11-20",
-          "halal": 229.14,
-          "index": 156.72
+          "halal": 231.1,
+          "index": 156.09
         },
         {
           "date": "2026-11-27",
-          "halal": 246.21,
-          "index": 165.47
+          "halal": 248.1,
+          "index": 164.81
+        },
+        {
+          "date": "2026-12-04",
+          "halal": 250.65,
+          "index": 164.75
         }
       ]
     },
     "5y": {
-      "start_date": "2021-12-03",
-      "end_date": "2026-11-27",
+      "start_date": "2021-12-10",
+      "end_date": "2026-12-04",
       "data_points": 261,
       "available_tickers": 225,
       "total_tickers": 225,
-      "halal_return_pct": 215.69,
-      "index_return_pct": 70.93,
-      "outperformance_pct": 144.76,
+      "halal_return_pct": 214.25,
+      "index_return_pct": 66.23,
+      "outperformance_pct": 148.02,
       "series": [
         {
-          "date": "2021-12-03",
-          "halal": 98.67,
-          "index": 99.53
-        },
-        {
           "date": "2021-12-10",
-          "halal": 102.83,
-          "index": 103.33
+          "halal": 100.32,
+          "index": 100.53
         },
         {
           "date": "2021-12-17",
-          "halal": 100.46,
-          "index": 101.3
+          "halal": 98.12,
+          "index": 98.55
         },
         {
           "date": "2021-12-24",
-          "halal": 104.37,
-          "index": 103.66
+          "halal": 101.95,
+          "index": 100.85
         },
         {
           "date": "2021-12-31",
-          "halal": 105.18,
-          "index": 104.62
+          "halal": 102.74,
+          "index": 101.78
         },
         {
           "date": "2022-01-07",
-          "halal": 102.16,
-          "index": 102.67
+          "halal": 99.85,
+          "index": 99.88
         },
         {
           "date": "2022-01-14",
-          "halal": 102.06,
-          "index": 102.37
+          "halal": 99.77,
+          "index": 99.59
         },
         {
           "date": "2022-01-21",
-          "halal": 95.12,
-          "index": 96.48
+          "halal": 93.01,
+          "index": 93.86
         },
         {
           "date": "2022-01-28",
-          "halal": 95.54,
-          "index": 97.35
+          "halal": 93.36,
+          "index": 94.71
         },
         {
           "date": "2022-02-04",
-          "halal": 98.0,
-          "index": 98.84
-        },
-        {
-          "date": "2022-02-11",
-          "halal": 96.41,
-          "index": 97.03
-        },
-        {
-          "date": "2022-02-18",
-          "halal": 95.82,
-          "index": 95.65
-        },
-        {
-          "date": "2022-02-25",
-          "halal": 96.57,
-          "index": 96.43
-        },
-        {
-          "date": "2022-03-04",
-          "halal": 95.55,
-          "index": 95.2
-        },
-        {
-          "date": "2022-03-11",
-          "halal": 92.7,
-          "index": 92.53
-        },
-        {
-          "date": "2022-03-18",
-          "halal": 99.91,
-          "index": 98.22
-        },
-        {
-          "date": "2022-03-25",
-          "halal": 102.97,
-          "index": 100.03
-        },
-        {
-          "date": "2022-04-01",
-          "halal": 102.8,
-          "index": 100.08
-        },
-        {
-          "date": "2022-04-08",
-          "halal": 99.9,
-          "index": 98.9
-        },
-        {
-          "date": "2022-04-15",
-          "halal": 97.21,
-          "index": 96.74
-        },
-        {
-          "date": "2022-04-22",
-          "halal": 94.63,
-          "index": 94.14
-        },
-        {
-          "date": "2022-04-29",
-          "halal": 92.19,
-          "index": 91.04
-        },
-        {
-          "date": "2022-05-06",
-          "halal": 92.37,
-          "index": 90.89
-        },
-        {
-          "date": "2022-05-13",
-          "halal": 89.95,
-          "index": 88.77
-        },
-        {
-          "date": "2022-05-20",
-          "halal": 86.71,
-          "index": 86.09
-        },
-        {
-          "date": "2022-05-27",
-          "halal": 93.57,
-          "index": 91.76
-        },
-        {
-          "date": "2022-06-03",
-          "halal": 91.91,
-          "index": 90.72
-        },
-        {
-          "date": "2022-06-10",
-          "halal": 87.2,
-          "index": 86.13
-        },
-        {
-          "date": "2022-06-17",
-          "halal": 81.75,
-          "index": 81.19
-        },
-        {
-          "date": "2022-06-24",
-          "halal": 87.32,
-          "index": 86.57
-        },
-        {
-          "date": "2022-07-01",
-          "halal": 83.33,
-          "index": 84.6
-        },
-        {
-          "date": "2022-07-08",
-          "halal": 86.54,
-          "index": 86.25
-        },
-        {
-          "date": "2022-07-15",
-          "halal": 86.49,
-          "index": 85.47
-        },
-        {
-          "date": "2022-07-22",
-          "halal": 89.96,
-          "index": 87.68
-        },
-        {
-          "date": "2022-07-29",
-          "halal": 94.02,
-          "index": 91.43
-        },
-        {
-          "date": "2022-08-05",
-          "halal": 94.94,
-          "index": 91.76
-        },
-        {
-          "date": "2022-08-12",
-          "halal": 97.32,
-          "index": 94.78
-        },
-        {
-          "date": "2022-08-19",
-          "halal": 95.97,
-          "index": 93.68
-        },
-        {
-          "date": "2022-08-26",
-          "halal": 91.91,
-          "index": 89.95
-        },
-        {
-          "date": "2022-09-02",
-          "halal": 87.08,
-          "index": 87.05
-        },
-        {
-          "date": "2022-09-09",
-          "halal": 90.76,
-          "index": 90.23
-        },
-        {
-          "date": "2022-09-16",
-          "halal": 86.37,
-          "index": 85.92
-        },
-        {
-          "date": "2022-09-23",
-          "halal": 82.53,
-          "index": 81.99
-        },
-        {
-          "date": "2022-09-30",
-          "halal": 80.1,
-          "index": 79.59
-        },
-        {
-          "date": "2022-10-07",
-          "halal": 81.21,
-          "index": 80.84
-        },
-        {
-          "date": "2022-10-14",
-          "halal": 78.76,
-          "index": 79.69
-        },
-        {
-          "date": "2022-10-21",
-          "halal": 83.25,
-          "index": 83.4
-        },
-        {
-          "date": "2022-10-28",
-          "halal": 88.39,
-          "index": 86.69
-        },
-        {
-          "date": "2022-11-04",
-          "halal": 85.75,
-          "index": 83.86
-        },
-        {
-          "date": "2022-11-11",
-          "halal": 92.08,
-          "index": 88.8
-        },
-        {
-          "date": "2022-11-18",
-          "halal": 91.18,
-          "index": 88.25
-        },
-        {
-          "date": "2022-11-25",
-          "halal": 92.55,
-          "index": 89.65
-        },
-        {
-          "date": "2022-12-02",
-          "halal": 93.78,
-          "index": 90.67
-        },
-        {
-          "date": "2022-12-09",
-          "halal": 90.96,
-          "index": 87.64
-        },
-        {
-          "date": "2022-12-16",
-          "halal": 88.42,
-          "index": 85.8
-        },
-        {
-          "date": "2022-12-23",
-          "halal": 86.48,
-          "index": 85.72
-        },
-        {
-          "date": "2022-12-30",
-          "halal": 86.2,
-          "index": 85.61
-        },
-        {
-          "date": "2023-01-06",
-          "halal": 87.53,
-          "index": 86.87
-        },
-        {
-          "date": "2023-01-13",
-          "halal": 90.9,
-          "index": 89.21
-        },
-        {
-          "date": "2023-01-20",
-          "halal": 91.47,
-          "index": 88.62
-        },
-        {
-          "date": "2023-01-27",
-          "halal": 96.06,
-          "index": 90.81
-        },
-        {
-          "date": "2023-02-03",
-          "halal": 98.59,
-          "index": 92.31
-        },
-        {
-          "date": "2023-02-10",
-          "halal": 97.97,
-          "index": 91.34
-        },
-        {
-          "date": "2023-02-17",
-          "halal": 98.12,
-          "index": 91.17
-        },
-        {
-          "date": "2023-02-24",
-          "halal": 96.7,
-          "index": 88.73
-        },
-        {
-          "date": "2023-03-03",
-          "halal": 99.2,
-          "index": 90.48
-        },
-        {
-          "date": "2023-03-10",
-          "halal": 95.32,
-          "index": 86.39
-        },
-        {
-          "date": "2023-03-17",
-          "halal": 98.14,
-          "index": 87.63
-        },
-        {
-          "date": "2023-03-24",
-          "halal": 100.37,
-          "index": 88.93
-        },
-        {
-          "date": "2023-03-31",
-          "halal": 104.1,
-          "index": 91.99
-        },
-        {
-          "date": "2023-04-07",
-          "halal": 102.54,
-          "index": 91.95
-        },
-        {
-          "date": "2023-04-14",
-          "halal": 103.55,
-          "index": 92.68
-        },
-        {
-          "date": "2023-04-21",
-          "halal": 103.07,
-          "index": 92.63
-        },
-        {
-          "date": "2023-04-28",
-          "halal": 103.85,
-          "index": 93.46
-        },
-        {
-          "date": "2023-05-05",
-          "halal": 104.5,
-          "index": 92.72
-        },
-        {
-          "date": "2023-05-12",
-          "halal": 104.14,
-          "index": 92.49
-        },
-        {
-          "date": "2023-05-19",
-          "halal": 107.72,
-          "index": 94.07
-        },
-        {
-          "date": "2023-05-26",
-          "halal": 111.97,
-          "index": 94.38
-        },
-        {
-          "date": "2023-06-02",
-          "halal": 114.02,
+          "halal": 95.76,
           "index": 96.16
         },
         {
+          "date": "2022-02-11",
+          "halal": 94.26,
+          "index": 94.39
+        },
+        {
+          "date": "2022-02-18",
+          "halal": 93.71,
+          "index": 93.05
+        },
+        {
+          "date": "2022-02-25",
+          "halal": 94.45,
+          "index": 93.81
+        },
+        {
+          "date": "2022-03-04",
+          "halal": 93.49,
+          "index": 92.61
+        },
+        {
+          "date": "2022-03-11",
+          "halal": 90.73,
+          "index": 90.02
+        },
+        {
+          "date": "2022-03-18",
+          "halal": 97.67,
+          "index": 95.56
+        },
+        {
+          "date": "2022-03-25",
+          "halal": 100.65,
+          "index": 97.31
+        },
+        {
+          "date": "2022-04-01",
+          "halal": 100.51,
+          "index": 97.36
+        },
+        {
+          "date": "2022-04-08",
+          "halal": 97.75,
+          "index": 96.21
+        },
+        {
+          "date": "2022-04-15",
+          "halal": 95.19,
+          "index": 94.11
+        },
+        {
+          "date": "2022-04-22",
+          "halal": 92.7,
+          "index": 91.58
+        },
+        {
+          "date": "2022-04-29",
+          "halal": 90.35,
+          "index": 88.56
+        },
+        {
+          "date": "2022-05-06",
+          "halal": 90.5,
+          "index": 88.42
+        },
+        {
+          "date": "2022-05-13",
+          "halal": 88.19,
+          "index": 86.36
+        },
+        {
+          "date": "2022-05-20",
+          "halal": 85.05,
+          "index": 83.76
+        },
+        {
+          "date": "2022-05-27",
+          "halal": 91.76,
+          "index": 89.27
+        },
+        {
+          "date": "2022-06-03",
+          "halal": 90.14,
+          "index": 88.25
+        },
+        {
+          "date": "2022-06-10",
+          "halal": 85.57,
+          "index": 83.79
+        },
+        {
+          "date": "2022-06-17",
+          "halal": 80.2,
+          "index": 78.99
+        },
+        {
+          "date": "2022-06-24",
+          "halal": 85.63,
+          "index": 84.22
+        },
+        {
+          "date": "2022-07-01",
+          "halal": 81.78,
+          "index": 82.31
+        },
+        {
+          "date": "2022-07-08",
+          "halal": 84.9,
+          "index": 83.91
+        },
+        {
+          "date": "2022-07-15",
+          "halal": 84.84,
+          "index": 83.15
+        },
+        {
+          "date": "2022-07-22",
+          "halal": 88.18,
+          "index": 85.3
+        },
+        {
+          "date": "2022-07-29",
+          "halal": 92.13,
+          "index": 88.95
+        },
+        {
+          "date": "2022-08-05",
+          "halal": 92.95,
+          "index": 89.26
+        },
+        {
+          "date": "2022-08-12",
+          "halal": 95.33,
+          "index": 92.21
+        },
+        {
+          "date": "2022-08-19",
+          "halal": 94.01,
+          "index": 91.14
+        },
+        {
+          "date": "2022-08-26",
+          "halal": 90.13,
+          "index": 87.5
+        },
+        {
+          "date": "2022-09-02",
+          "halal": 85.47,
+          "index": 84.68
+        },
+        {
+          "date": "2022-09-09",
+          "halal": 89.1,
+          "index": 87.78
+        },
+        {
+          "date": "2022-09-16",
+          "halal": 84.8,
+          "index": 83.58
+        },
+        {
+          "date": "2022-09-23",
+          "halal": 80.99,
+          "index": 79.76
+        },
+        {
+          "date": "2022-09-30",
+          "halal": 78.69,
+          "index": 77.43
+        },
+        {
+          "date": "2022-10-07",
+          "halal": 79.79,
+          "index": 78.65
+        },
+        {
+          "date": "2022-10-14",
+          "halal": 77.37,
+          "index": 77.53
+        },
+        {
+          "date": "2022-10-21",
+          "halal": 81.77,
+          "index": 81.14
+        },
+        {
+          "date": "2022-10-28",
+          "halal": 86.76,
+          "index": 84.33
+        },
+        {
+          "date": "2022-11-04",
+          "halal": 84.19,
+          "index": 81.58
+        },
+        {
+          "date": "2022-11-11",
+          "halal": 90.34,
+          "index": 86.39
+        },
+        {
+          "date": "2022-11-18",
+          "halal": 89.49,
+          "index": 85.85
+        },
+        {
+          "date": "2022-11-25",
+          "halal": 90.81,
+          "index": 87.22
+        },
+        {
+          "date": "2022-12-02",
+          "halal": 91.97,
+          "index": 88.21
+        },
+        {
+          "date": "2022-12-09",
+          "halal": 89.19,
+          "index": 85.25
+        },
+        {
+          "date": "2022-12-16",
+          "halal": 86.69,
+          "index": 83.47
+        },
+        {
+          "date": "2022-12-23",
+          "halal": 84.8,
+          "index": 83.39
+        },
+        {
+          "date": "2022-12-30",
+          "halal": 84.56,
+          "index": 83.28
+        },
+        {
+          "date": "2023-01-06",
+          "halal": 85.88,
+          "index": 84.51
+        },
+        {
+          "date": "2023-01-13",
+          "halal": 89.09,
+          "index": 86.78
+        },
+        {
+          "date": "2023-01-20",
+          "halal": 89.61,
+          "index": 86.21
+        },
+        {
+          "date": "2023-01-27",
+          "halal": 94.07,
+          "index": 88.35
+        },
+        {
+          "date": "2023-02-03",
+          "halal": 96.45,
+          "index": 89.8
+        },
+        {
+          "date": "2023-02-10",
+          "halal": 95.88,
+          "index": 88.86
+        },
+        {
+          "date": "2023-02-17",
+          "halal": 96.02,
+          "index": 88.69
+        },
+        {
+          "date": "2023-02-24",
+          "halal": 94.6,
+          "index": 86.32
+        },
+        {
+          "date": "2023-03-03",
+          "halal": 97.01,
+          "index": 88.02
+        },
+        {
+          "date": "2023-03-10",
+          "halal": 93.22,
+          "index": 84.04
+        },
+        {
+          "date": "2023-03-17",
+          "halal": 95.89,
+          "index": 85.25
+        },
+        {
+          "date": "2023-03-24",
+          "halal": 98.05,
+          "index": 86.51
+        },
+        {
+          "date": "2023-03-31",
+          "halal": 101.68,
+          "index": 89.49
+        },
+        {
+          "date": "2023-04-07",
+          "halal": 100.1,
+          "index": 89.45
+        },
+        {
+          "date": "2023-04-14",
+          "halal": 101.15,
+          "index": 90.17
+        },
+        {
+          "date": "2023-04-21",
+          "halal": 100.61,
+          "index": 90.11
+        },
+        {
+          "date": "2023-04-28",
+          "halal": 101.33,
+          "index": 90.92
+        },
+        {
+          "date": "2023-05-05",
+          "halal": 101.9,
+          "index": 90.2
+        },
+        {
+          "date": "2023-05-12",
+          "halal": 101.56,
+          "index": 89.98
+        },
+        {
+          "date": "2023-05-19",
+          "halal": 105.04,
+          "index": 91.51
+        },
+        {
+          "date": "2023-05-26",
+          "halal": 109.11,
+          "index": 91.82
+        },
+        {
+          "date": "2023-06-02",
+          "halal": 111.04,
+          "index": 93.55
+        },
+        {
           "date": "2023-06-09",
-          "halal": 114.95,
-          "index": 96.6
+          "halal": 111.94,
+          "index": 93.98
         },
         {
           "date": "2023-06-16",
-          "halal": 119.43,
-          "index": 99.12
+          "halal": 116.25,
+          "index": 96.43
         },
         {
           "date": "2023-06-23",
-          "halal": 117.69,
-          "index": 97.71
+          "halal": 114.51,
+          "index": 95.05
         },
         {
           "date": "2023-06-30",
-          "halal": 121.02,
-          "index": 99.98
+          "halal": 117.75,
+          "index": 97.26
         },
         {
           "date": "2023-07-07",
-          "halal": 119.38,
-          "index": 98.91
+          "halal": 116.13,
+          "index": 96.23
         },
         {
           "date": "2023-07-14",
-          "halal": 122.74,
-          "index": 101.33
+          "halal": 119.33,
+          "index": 98.58
         },
         {
           "date": "2023-07-21",
-          "halal": 123.34,
-          "index": 101.99
+          "halal": 119.91,
+          "index": 99.22
         },
         {
           "date": "2023-07-28",
-          "halal": 125.46,
-          "index": 103.06
+          "halal": 121.94,
+          "index": 100.26
         },
         {
           "date": "2023-08-04",
-          "halal": 122.24,
-          "index": 100.78
+          "halal": 118.81,
+          "index": 98.04
         },
         {
           "date": "2023-08-11",
-          "halal": 120.83,
-          "index": 100.51
+          "halal": 117.55,
+          "index": 97.78
         },
         {
           "date": "2023-08-18",
-          "halal": 119.43,
-          "index": 98.45
+          "halal": 116.12,
+          "index": 95.78
         },
         {
           "date": "2023-08-25",
-          "halal": 121.83,
-          "index": 99.23
+          "halal": 118.44,
+          "index": 96.54
         },
         {
           "date": "2023-09-01",
-          "halal": 126.67,
-          "index": 101.76
+          "halal": 123.17,
+          "index": 99.0
         },
         {
           "date": "2023-09-08",
-          "halal": 124.0,
-          "index": 100.48
+          "halal": 120.7,
+          "index": 97.75
         },
         {
           "date": "2023-09-15",
-          "halal": 123.0,
-          "index": 100.35
+          "halal": 119.75,
+          "index": 97.63
         },
         {
           "date": "2023-09-22",
-          "halal": 119.63,
-          "index": 97.42
+          "halal": 116.49,
+          "index": 94.77
         },
         {
           "date": "2023-09-29",
-          "halal": 119.8,
-          "index": 96.76
+          "halal": 116.66,
+          "index": 94.13
         },
         {
           "date": "2023-10-06",
-          "halal": 121.37,
-          "index": 97.22
+          "halal": 118.14,
+          "index": 94.58
         },
         {
           "date": "2023-10-13",
-          "halal": 121.95,
-          "index": 97.67
+          "halal": 118.73,
+          "index": 95.01
         },
         {
           "date": "2023-10-20",
-          "halal": 117.43,
-          "index": 95.33
+          "halal": 114.35,
+          "index": 92.74
         },
         {
           "date": "2023-10-27",
-          "halal": 114.19,
-          "index": 92.95
+          "halal": 111.18,
+          "index": 90.43
         },
         {
           "date": "2023-11-03",
-          "halal": 121.37,
-          "index": 98.39
+          "halal": 118.15,
+          "index": 95.72
         },
         {
           "date": "2023-11-10",
-          "halal": 124.24,
-          "index": 99.73
+          "halal": 120.87,
+          "index": 97.02
         },
         {
           "date": "2023-11-17",
-          "halal": 127.29,
-          "index": 102.03
+          "halal": 123.83,
+          "index": 99.26
         },
         {
           "date": "2023-11-24",
-          "halal": 128.03,
-          "index": 103.05
+          "halal": 124.62,
+          "index": 100.25
         },
         {
           "date": "2023-12-01",
-          "halal": 128.94,
-          "index": 103.91
+          "halal": 125.55,
+          "index": 101.09
         },
         {
           "date": "2023-12-08",
-          "halal": 129.73,
-          "index": 104.16
+          "halal": 126.28,
+          "index": 101.33
         },
         {
           "date": "2023-12-15",
-          "halal": 134.8,
-          "index": 106.66
+          "halal": 131.29,
+          "index": 103.76
         },
         {
           "date": "2023-12-22",
-          "halal": 135.26,
-          "index": 107.64
+          "halal": 131.79,
+          "index": 104.72
         },
         {
           "date": "2023-12-29",
-          "halal": 135.74,
-          "index": 108.02
+          "halal": 132.24,
+          "index": 105.08
         },
         {
           "date": "2024-01-05",
-          "halal": 132.74,
-          "index": 106.34
+          "halal": 129.34,
+          "index": 103.45
         },
         {
           "date": "2024-01-12",
-          "halal": 136.36,
-          "index": 108.33
+          "halal": 132.8,
+          "index": 105.39
         },
         {
           "date": "2024-01-19",
-          "halal": 140.02,
-          "index": 109.64
+          "halal": 136.29,
+          "index": 106.66
         },
         {
           "date": "2024-01-26",
-          "halal": 140.18,
-          "index": 110.77
+          "halal": 136.46,
+          "index": 107.76
         },
         {
           "date": "2024-02-02",
-          "halal": 142.27,
-          "index": 112.34
+          "halal": 138.44,
+          "index": 109.29
         },
         {
           "date": "2024-02-09",
-          "halal": 145.99,
-          "index": 113.9
+          "halal": 141.99,
+          "index": 110.81
         },
         {
           "date": "2024-02-16",
-          "halal": 145.65,
-          "index": 113.52
+          "halal": 141.62,
+          "index": 110.43
         },
         {
           "date": "2024-02-23",
-          "halal": 148.42,
-          "index": 115.41
+          "halal": 144.11,
+          "index": 112.28
         },
         {
           "date": "2024-03-01",
-          "halal": 152.48,
-          "index": 116.55
+          "halal": 148.19,
+          "index": 113.38
         },
         {
           "date": "2024-03-08",
-          "halal": 150.88,
-          "index": 116.29
+          "halal": 146.57,
+          "index": 113.13
         },
         {
           "date": "2024-03-15",
-          "halal": 149.57,
-          "index": 116.22
+          "halal": 145.21,
+          "index": 113.07
         },
         {
           "date": "2024-03-22",
-          "halal": 153.61,
-          "index": 118.82
+          "halal": 149.16,
+          "index": 115.59
         },
         {
           "date": "2024-03-29",
-          "halal": 154.06,
-          "index": 119.24
+          "halal": 149.7,
+          "index": 116.0
         },
         {
           "date": "2024-04-05",
-          "halal": 151.93,
-          "index": 118.18
+          "halal": 147.71,
+          "index": 114.97
         },
         {
           "date": "2024-04-12",
-          "halal": 150.83,
-          "index": 116.46
+          "halal": 146.56,
+          "index": 113.29
         },
         {
           "date": "2024-04-19",
-          "halal": 142.61,
-          "index": 112.88
+          "halal": 138.66,
+          "index": 109.81
         },
         {
           "date": "2024-04-26",
-          "halal": 149.58,
-          "index": 115.86
+          "halal": 145.38,
+          "index": 112.72
         },
         {
           "date": "2024-05-03",
-          "halal": 151.78,
-          "index": 116.56
+          "halal": 147.38,
+          "index": 113.39
         },
         {
           "date": "2024-05-10",
-          "halal": 154.12,
-          "index": 118.73
+          "halal": 149.72,
+          "index": 115.51
         },
         {
           "date": "2024-05-17",
-          "halal": 158.03,
-          "index": 120.7
+          "halal": 153.56,
+          "index": 117.42
         },
         {
           "date": "2024-05-24",
-          "halal": 160.24,
-          "index": 120.69
+          "halal": 155.61,
+          "index": 117.41
         },
         {
           "date": "2024-05-31",
-          "halal": 159.51,
-          "index": 120.22
+          "halal": 154.76,
+          "index": 116.96
         },
         {
           "date": "2024-06-07",
-          "halal": 162.79,
-          "index": 121.73
+          "halal": 157.8,
+          "index": 118.43
         },
         {
           "date": "2024-06-14",
-          "halal": 168.52,
-          "index": 123.73
+          "halal": 163.27,
+          "index": 120.37
         },
         {
           "date": "2024-06-21",
-          "halal": 168.74,
-          "index": 124.53
+          "halal": 163.55,
+          "index": 121.15
         },
         {
           "date": "2024-06-28",
-          "halal": 168.56,
-          "index": 124.46
+          "halal": 163.38,
+          "index": 121.08
         },
         {
           "date": "2024-07-05",
-          "halal": 173.65,
-          "index": 126.85
+          "halal": 168.29,
+          "index": 123.4
         },
         {
           "date": "2024-07-12",
-          "halal": 176.85,
-          "index": 128.07
+          "halal": 171.36,
+          "index": 124.59
         },
         {
           "date": "2024-07-19",
-          "halal": 170.82,
-          "index": 125.55
+          "halal": 165.46,
+          "index": 122.14
         },
         {
           "date": "2024-07-26",
-          "halal": 168.08,
-          "index": 124.51
+          "halal": 162.77,
+          "index": 121.13
         },
         {
           "date": "2024-08-02",
-          "halal": 163.6,
-          "index": 121.87
+          "halal": 158.24,
+          "index": 118.56
         },
         {
           "date": "2024-08-09",
-          "halal": 163.95,
-          "index": 121.89
+          "halal": 158.76,
+          "index": 118.58
         },
         {
           "date": "2024-08-16",
-          "halal": 173.8,
-          "index": 126.77
+          "halal": 168.21,
+          "index": 123.33
         },
         {
           "date": "2024-08-23",
-          "halal": 176.59,
-          "index": 128.56
+          "halal": 170.88,
+          "index": 125.07
         },
         {
           "date": "2024-08-30",
-          "halal": 176.0,
-          "index": 128.91
+          "halal": 170.42,
+          "index": 125.41
         },
         {
           "date": "2024-09-06",
-          "halal": 165.74,
-          "index": 123.58
+          "halal": 160.49,
+          "index": 120.22
         },
         {
           "date": "2024-09-13",
-          "halal": 174.76,
-          "index": 128.53
+          "halal": 169.19,
+          "index": 125.04
         },
         {
           "date": "2024-09-20",
-          "halal": 177.46,
-          "index": 130.36
+          "halal": 171.9,
+          "index": 126.82
         },
         {
           "date": "2024-09-27",
-          "halal": 180.49,
-          "index": 131.1
+          "halal": 174.88,
+          "index": 127.53
         },
         {
           "date": "2024-10-04",
-          "halal": 181.14,
-          "index": 131.44
+          "halal": 175.49,
+          "index": 127.87
         },
         {
           "date": "2024-10-11",
-          "halal": 183.86,
-          "index": 132.96
+          "halal": 178.1,
+          "index": 129.34
         },
         {
           "date": "2024-10-18",
-          "halal": 185.17,
-          "index": 134.11
+          "halal": 179.29,
+          "index": 130.46
         },
         {
           "date": "2024-10-25",
-          "halal": 184.33,
-          "index": 132.83
+          "halal": 178.42,
+          "index": 129.22
         },
         {
           "date": "2024-11-01",
-          "halal": 180.48,
-          "index": 131.0
+          "halal": 174.64,
+          "index": 127.44
         },
         {
           "date": "2024-11-08",
-          "halal": 191.02,
-          "index": 137.22
+          "halal": 185.02,
+          "index": 133.5
         },
         {
           "date": "2024-11-15",
-          "halal": 184.34,
-          "index": 134.37
+          "halal": 178.51,
+          "index": 130.72
         },
         {
           "date": "2024-11-22",
-          "halal": 189.12,
-          "index": 136.61
+          "halal": 183.22,
+          "index": 132.9
         },
         {
           "date": "2024-11-29",
-          "halal": 190.18,
-          "index": 138.23
+          "halal": 184.23,
+          "index": 134.47
         },
         {
           "date": "2024-12-06",
-          "halal": 192.7,
-          "index": 139.43
+          "halal": 186.71,
+          "index": 135.64
         },
         {
           "date": "2024-12-13",
-          "halal": 192.94,
-          "index": 138.61
+          "halal": 187.01,
+          "index": 134.84
         },
         {
           "date": "2024-12-20",
-          "halal": 189.26,
-          "index": 136.07
+          "halal": 183.29,
+          "index": 132.37
         },
         {
           "date": "2024-12-27",
-          "halal": 191.58,
-          "index": 136.95
+          "halal": 185.52,
+          "index": 133.23
         },
         {
           "date": "2025-01-03",
-          "halal": 190.79,
-          "index": 136.25
+          "halal": 184.78,
+          "index": 132.55
         },
         {
           "date": "2025-01-10",
-          "halal": 187.44,
-          "index": 133.61
+          "halal": 181.65,
+          "index": 129.98
         },
         {
           "date": "2025-01-17",
-          "halal": 192.33,
-          "index": 137.55
+          "halal": 186.47,
+          "index": 133.81
         },
         {
           "date": "2025-01-24",
-          "halal": 194.27,
-          "index": 139.94
+          "halal": 188.42,
+          "index": 136.14
         },
         {
           "date": "2025-01-31",
-          "halal": 191.12,
-          "index": 138.52
+          "halal": 185.38,
+          "index": 134.76
         },
         {
           "date": "2025-02-07",
-          "halal": 191.54,
-          "index": 138.28
+          "halal": 185.76,
+          "index": 134.52
         },
         {
           "date": "2025-02-14",
-          "halal": 196.7,
-          "index": 140.34
+          "halal": 190.62,
+          "index": 136.52
         },
         {
           "date": "2025-02-21",
-          "halal": 195.05,
-          "index": 138.09
+          "halal": 188.98,
+          "index": 134.34
         },
         {
           "date": "2025-02-28",
-          "halal": 190.82,
-          "index": 136.76
+          "halal": 184.87,
+          "index": 133.05
         },
         {
           "date": "2025-03-07",
-          "halal": 184.25,
-          "index": 132.56
+          "halal": 178.5,
+          "index": 128.96
         },
         {
           "date": "2025-03-14",
-          "halal": 180.5,
-          "index": 129.54
+          "halal": 174.93,
+          "index": 126.02
         },
         {
           "date": "2025-03-21",
-          "halal": 181.15,
-          "index": 130.2
+          "halal": 175.59,
+          "index": 126.67
         },
         {
           "date": "2025-03-28",
-          "halal": 177.73,
-          "index": 128.28
+          "halal": 172.22,
+          "index": 124.8
         },
         {
           "date": "2025-04-04",
-          "halal": 157.69,
-          "index": 116.65
+          "halal": 152.68,
+          "index": 113.48
         },
         {
           "date": "2025-04-11",
-          "halal": 168.11,
-          "index": 123.27
+          "halal": 162.71,
+          "index": 119.92
         },
         {
           "date": "2025-04-18",
-          "halal": 166.45,
-          "index": 121.53
+          "halal": 161.22,
+          "index": 118.23
         },
         {
           "date": "2025-04-25",
-          "halal": 176.91,
-          "index": 127.12
+          "halal": 171.43,
+          "index": 123.67
         },
         {
           "date": "2025-05-02",
-          "halal": 180.27,
-          "index": 130.84
+          "halal": 174.76,
+          "index": 127.29
         },
         {
           "date": "2025-05-09",
-          "halal": 179.47,
-          "index": 130.29
+          "halal": 174.01,
+          "index": 126.75
         },
         {
           "date": "2025-05-16",
-          "halal": 192.64,
-          "index": 137.18
+          "halal": 186.76,
+          "index": 133.45
         },
         {
           "date": "2025-05-23",
-          "halal": 186.18,
-          "index": 133.7
+          "halal": 180.57,
+          "index": 130.06
         },
         {
           "date": "2025-05-30",
-          "halal": 189.6,
-          "index": 136.07
+          "halal": 183.81,
+          "index": 132.37
         },
         {
           "date": "2025-06-06",
-          "halal": 193.25,
-          "index": 138.32
+          "halal": 187.41,
+          "index": 134.56
         },
         {
           "date": "2025-06-13",
-          "halal": 193.52,
-          "index": 137.83
+          "halal": 187.75,
+          "index": 134.08
         },
         {
           "date": "2025-06-20",
-          "halal": 194.15,
-          "index": 137.6
+          "halal": 188.41,
+          "index": 133.87
         },
         {
           "date": "2025-06-27",
-          "halal": 200.13,
-          "index": 142.38
+          "halal": 194.21,
+          "index": 138.51
         },
         {
           "date": "2025-07-04",
-          "halal": 204.92,
-          "index": 144.8
+          "halal": 198.81,
+          "index": 140.86
         },
         {
           "date": "2025-07-11",
-          "halal": 205.3,
-          "index": 144.4
+          "halal": 199.14,
+          "index": 140.48
         },
         {
           "date": "2025-07-18",
-          "halal": 206.35,
-          "index": 145.31
+          "halal": 200.12,
+          "index": 141.37
         },
         {
           "date": "2025-07-25",
-          "halal": 209.85,
-          "index": 147.52
+          "halal": 203.57,
+          "index": 143.51
         },
         {
           "date": "2025-08-01",
-          "halal": 204.3,
-          "index": 143.96
+          "halal": 198.07,
+          "index": 140.05
         },
         {
           "date": "2025-08-08",
-          "halal": 211.35,
-          "index": 147.54
+          "halal": 204.72,
+          "index": 143.53
         },
         {
           "date": "2025-08-15",
-          "halal": 214.13,
-          "index": 148.99
+          "halal": 207.51,
+          "index": 144.94
         },
         {
           "date": "2025-08-22",
-          "halal": 215.12,
-          "index": 149.42
+          "halal": 208.5,
+          "index": 145.36
         },
         {
           "date": "2025-08-29",
-          "halal": 215.14,
-          "index": 149.36
+          "halal": 208.59,
+          "index": 145.3
         },
         {
           "date": "2025-09-05",
-          "halal": 216.81,
-          "index": 149.87
+          "halal": 210.34,
+          "index": 145.8
         },
         {
           "date": "2025-09-12",
-          "halal": 221.17,
-          "index": 152.22
+          "halal": 214.7,
+          "index": 148.09
         },
         {
           "date": "2025-09-19",
-          "halal": 225.47,
-          "index": 154.1
+          "halal": 219.04,
+          "index": 149.92
         },
         {
           "date": "2025-09-26",
-          "halal": 226.91,
-          "index": 153.67
+          "halal": 220.28,
+          "index": 149.49
         },
         {
           "date": "2025-10-03",
-          "halal": 233.82,
-          "index": 155.38
+          "halal": 227.14,
+          "index": 151.16
         },
         {
           "date": "2025-10-10",
-          "halal": 228.51,
-          "index": 151.62
+          "halal": 222.12,
+          "index": 147.51
         },
         {
           "date": "2025-10-17",
-          "halal": 234.17,
-          "index": 154.26
+          "halal": 227.74,
+          "index": 150.07
         },
         {
           "date": "2025-10-24",
-          "halal": 239.64,
-          "index": 157.25
+          "halal": 233.15,
+          "index": 152.98
         },
         {
           "date": "2025-10-31",
-          "halal": 244.27,
-          "index": 158.37
+          "halal": 237.63,
+          "index": 154.07
         },
         {
           "date": "2025-11-07",
-          "halal": 240.59,
-          "index": 155.79
+          "halal": 234.2,
+          "index": 151.56
         },
         {
           "date": "2025-11-14",
-          "halal": 242.59,
-          "index": 156.01
+          "halal": 236.04,
+          "index": 151.78
         },
         {
           "date": "2025-11-21",
-          "halal": 237.47,
-          "index": 153.02
+          "halal": 230.83,
+          "index": 148.86
         },
         {
           "date": "2025-11-28",
-          "halal": 246.96,
-          "index": 158.68
+          "halal": 240.38,
+          "index": 154.37
         },
         {
           "date": "2025-12-05",
-          "halal": 248.72,
-          "index": 159.21
+          "halal": 242.13,
+          "index": 154.89
         },
         {
           "date": "2025-12-12",
-          "halal": 247.24,
-          "index": 158.3
+          "halal": 240.68,
+          "index": 154.0
         },
         {
           "date": "2025-12-19",
-          "halal": 247.89,
-          "index": 158.49
+          "halal": 241.35,
+          "index": 154.19
         },
         {
           "date": "2025-12-26",
-          "halal": 251.38,
-          "index": 160.76
+          "halal": 244.74,
+          "index": 156.39
         },
         {
           "date": "2026-01-02",
-          "halal": 250.03,
-          "index": 159.09
+          "halal": 243.52,
+          "index": 154.77
         },
         {
           "date": "2026-01-09",
-          "halal": 251.63,
-          "index": 161.63
+          "halal": 245.28,
+          "index": 157.24
         },
         {
           "date": "2026-01-16",
-          "halal": 252.91,
-          "index": 161.07
+          "halal": 246.7,
+          "index": 156.7
         },
         {
           "date": "2026-01-23",
-          "halal": 253.17,
-          "index": 160.5
+          "halal": 247.05,
+          "index": 156.14
         },
         {
           "date": "2026-01-30",
-          "halal": 255.95,
-          "index": 161.14
+          "halal": 249.72,
+          "index": 156.77
         },
         {
           "date": "2026-02-06",
-          "halal": 260.76,
-          "index": 160.83
+          "halal": 254.37,
+          "index": 156.46
         },
         {
           "date": "2026-02-13",
-          "halal": 257.51,
-          "index": 158.76
+          "halal": 251.5,
+          "index": 154.45
         },
         {
           "date": "2026-02-20",
-          "halal": 260.16,
-          "index": 160.55
+          "halal": 253.89,
+          "index": 156.19
         },
         {
           "date": "2026-02-27",
-          "halal": 260.09,
-          "index": 159.75
+          "halal": 253.96,
+          "index": 155.41
         },
         {
           "date": "2026-03-06",
-          "halal": 253.33,
-          "index": 156.58
+          "halal": 247.3,
+          "index": 152.33
         },
         {
           "date": "2026-03-13",
-          "halal": 251.29,
-          "index": 154.23
+          "halal": 245.51,
+          "index": 150.04
         },
         {
           "date": "2026-03-20",
-          "halal": 246.66,
-          "index": 151.45
+          "halal": 241.09,
+          "index": 147.33
         },
         {
           "date": "2026-03-27",
-          "halal": 243.91,
-          "index": 148.07
+          "halal": 238.29,
+          "index": 144.05
         },
         {
           "date": "2026-04-03",
-          "halal": 251.28,
-          "index": 153.14
+          "halal": 245.56,
+          "index": 148.98
         },
         {
           "date": "2026-04-10",
-          "halal": 259.69,
-          "index": 158.66
+          "halal": 253.94,
+          "index": 154.35
         },
         {
           "date": "2026-04-17",
-          "halal": 271.31,
-          "index": 165.83
+          "halal": 265.42,
+          "index": 161.32
         },
         {
           "date": "2026-04-24",
-          "halal": 275.31,
-          "index": 166.71
+          "halal": 269.57,
+          "index": 162.18
         },
         {
           "date": "2026-05-01",
-          "halal": 278.87,
-          "index": 168.28
+          "halal": 273.26,
+          "index": 163.71
         },
         {
           "date": "2026-05-08",
-          "halal": 289.55,
-          "index": 172.24
+          "halal": 284.08,
+          "index": 167.56
         },
         {
           "date": "2026-05-15",
-          "halal": 292.82,
-          "index": 172.6
+          "halal": 287.39,
+          "index": 167.92
         },
         {
           "date": "2026-05-22",
-          "halal": 298.74,
-          "index": 174.12
+          "halal": 293.48,
+          "index": 169.39
         },
         {
           "date": "2026-05-29",
-          "halal": 303.46,
-          "index": 176.65
+          "halal": 298.65,
+          "index": 171.85
         },
         {
           "date": "2026-06-05",
-          "halal": 298.12,
-          "index": 172.23
+          "halal": 293.3,
+          "index": 167.55
         },
         {
           "date": "2026-06-12",
-          "halal": 300.94,
-          "index": 173.21
+          "halal": 296.47,
+          "index": 168.5
         },
         {
           "date": "2026-06-19",
-          "halal": 304.25,
-          "index": 174.82
+          "halal": 299.94,
+          "index": 170.07
         },
         {
           "date": "2026-06-26",
-          "halal": 300.65,
-          "index": 170.67
+          "halal": 296.6,
+          "index": 166.03
         },
         {
           "date": "2026-07-03",
-          "halal": 307.38,
-          "index": 174.36
+          "halal": 303.04,
+          "index": 169.63
         },
         {
           "date": "2026-07-10",
-          "halal": 313.1,
-          "index": 176.74
+          "halal": 308.54,
+          "index": 171.94
         },
         {
           "date": "2026-07-17",
-          "halal": 309.63,
-          "index": 174.01
+          "halal": 304.85,
+          "index": 169.29
         },
         {
           "date": "2026-07-24",
-          "halal": 310.03,
-          "index": 172.99
+          "halal": 305.2,
+          "index": 168.29
         },
         {
           "date": "2026-07-31",
-          "halal": 305.98,
-          "index": 174.89
+          "halal": 301.38,
+          "index": 170.14
         },
         {
           "date": "2026-08-07",
-          "halal": 319.02,
-          "index": 181.03
+          "halal": 314.23,
+          "index": 176.11
         },
         {
           "date": "2026-08-14",
-          "halal": 321.45,
-          "index": 181.75
+          "halal": 316.91,
+          "index": 176.81
         },
         {
           "date": "2026-08-21",
-          "halal": 320.61,
-          "index": 179.26
+          "halal": 315.94,
+          "index": 174.4
         },
         {
           "date": "2026-08-28",
-          "halal": 320.55,
-          "index": 180.11
+          "halal": 315.75,
+          "index": 175.22
         },
         {
           "date": "2026-09-04",
-          "halal": 322.39,
-          "index": 180.31
+          "halal": 317.44,
+          "index": 175.41
         },
         {
           "date": "2026-09-11",
-          "halal": 321.18,
-          "index": 178.93
+          "halal": 316.42,
+          "index": 174.07
         },
         {
           "date": "2026-09-18",
-          "halal": 323.4,
-          "index": 178.76
+          "halal": 318.8,
+          "index": 173.91
         },
         {
           "date": "2026-09-25",
-          "halal": 328.85,
-          "index": 181.03
+          "halal": 324.38,
+          "index": 176.11
         },
         {
           "date": "2026-10-02",
-          "halal": 329.16,
-          "index": 180.63
+          "halal": 324.85,
+          "index": 175.72
         },
         {
           "date": "2026-10-09",
-          "halal": 332.8,
-          "index": 182.73
+          "halal": 328.56,
+          "index": 177.76
         },
         {
           "date": "2026-10-16",
-          "halal": 325.92,
-          "index": 179.13
+          "halal": 321.01,
+          "index": 174.26
         },
         {
           "date": "2026-10-23",
-          "halal": 327.69,
-          "index": 178.36
+          "halal": 322.83,
+          "index": 173.52
         },
         {
           "date": "2026-10-30",
-          "halal": 329.97,
-          "index": 177.36
+          "halal": 325.14,
+          "index": 172.55
         },
         {
           "date": "2026-11-06",
-          "halal": 313.97,
-          "index": 172.57
+          "halal": 308.73,
+          "index": 167.88
         },
         {
           "date": "2026-11-13",
-          "halal": 324.26,
-          "index": 177.05
+          "halal": 319.62,
+          "index": 172.24
         },
         {
           "date": "2026-11-20",
-          "halal": 293.8,
-          "index": 161.89
+          "halal": 289.74,
+          "index": 157.5
         },
         {
           "date": "2026-11-27",
-          "halal": 315.69,
-          "index": 170.93
+          "halal": 311.06,
+          "index": 166.29
+        },
+        {
+          "date": "2026-12-04",
+          "halal": 314.25,
+          "index": 166.23
         }
       ]
     }

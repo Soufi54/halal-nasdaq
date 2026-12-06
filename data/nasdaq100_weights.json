@@ -3,79 +3,79 @@
     "rank": 1,
     "company": "Apple Inc.",
     "ticker": "AAPL",
-    "weight": 13.73
+    "weight": 13.35
   },
   {
     "rank": 2,
-    "company": "Microsoft Corp",
-    "ticker": "MSFT",
-    "weight": 9.64
+    "company": "Nvidia Corp",
+    "ticker": "NVDA",
+    "weight": 8.9
   },
   {
     "rank": 3,
-    "company": "Nvidia Corp",
-    "ticker": "NVDA",
-    "weight": 9.58
+    "company": "Microsoft Corp",
+    "ticker": "MSFT",
+    "weight": 8.88
   },
   {
     "rank": 4,
     "company": "Amazon.Com Inc",
     "ticker": "AMZN",
-    "weight": 7.24
+    "weight": 7.31
   },
   {
     "rank": 5,
-    "company": "Space Exploration Technologies Corp. Class A Common Stock",
-    "ticker": "SPCX",
+    "company": "Alphabet Inc. Class A Common Stock",
+    "ticker": "GOOGL",
     "weight": 4.78
   },
   {
     "rank": 6,
-    "company": "Alphabet Inc. Class A Common Stock",
-    "ticker": "GOOGL",
-    "weight": 4.57
+    "company": "Space Exploration Technologies Corp. Class A Common Stock",
+    "ticker": "SPCX",
+    "weight": 4.76
   },
   {
     "rank": 7,
     "company": "Alphabet Inc. Class C Capital Stock",
     "ticker": "GOOG",
-    "weight": 4.29
+    "weight": 4.48
   },
   {
     "rank": 8,
-    "company": "Meta Platforms, Inc. Class A Common Stock",
-    "ticker": "META",
-    "weight": 4.24
+    "company": "Tesla, Inc. Common Stock",
+    "ticker": "TSLA",
+    "weight": 4.31
   },
   {
     "rank": 9,
-    "company": "Tesla, Inc. Common Stock",
-    "ticker": "TSLA",
-    "weight": 4.17
+    "company": "Meta Platforms, Inc. Class A Common Stock",
+    "ticker": "META",
+    "weight": 4.25
   },
   {
     "rank": 10,
     "company": "Broadcom Inc. Common Stock",
     "ticker": "AVGO",
-    "weight": 3.93
+    "weight": 4.02
   },
   {
     "rank": 11,
     "company": "Walmart Inc. Common Stock",
     "ticker": "WMT",
-    "weight": 2.78
+    "weight": 2.67
   },
   {
     "rank": 12,
     "company": "Micron Technology, Inc.",
     "ticker": "MU",
-    "weight": 1.93
+    "weight": 2.19
   },
   {
     "rank": 13,
     "company": "Advanced Micro Devices",
     "ticker": "AMD",
-    "weight": 1.85
+    "weight": 1.98
   },
   {
     "rank": 14,
@@ -87,73 +87,73 @@
     "rank": 15,
     "company": "Costco Wholesale Corp",
     "ticker": "COST",
-    "weight": 1.28
+    "weight": 1.3
   },
   {
     "rank": 16,
-    "company": "Palantir Technologies Inc. Class A Common Stock",
-    "ticker": "PLTR",
-    "weight": 1.09
+    "company": "Cisco Systems, Inc. Common Stock (DE)",
+    "ticker": "CSCO",
+    "weight": 1.15
   },
   {
     "rank": 17,
-    "company": "Cisco Systems, Inc. Common Stock (DE)",
-    "ticker": "CSCO",
-    "weight": 1.01
+    "company": "Palantir Technologies Inc. Class A Common Stock",
+    "ticker": "PLTR",
+    "weight": 1.14
   },
   {
     "rank": 18,
-    "company": "Intel Corp",
-    "ticker": "INTC",
-    "weight": 0.8
+    "company": "Palo Alto Networks, Inc. Common Stock",
+    "ticker": "PANW",
+    "weight": 1.02
   },
   {
     "rank": 19,
-    "company": "Palo Alto Networks, Inc. Common Stock",
-    "ticker": "PANW",
-    "weight": 0.79
+    "company": "Intel Corp",
+    "ticker": "INTC",
+    "weight": 0.83
   },
   {
     "rank": 20,
-    "company": "Texas Instruments Incorporated",
-    "ticker": "TXN",
-    "weight": 0.68
+    "company": "CrowdStrike Holdings, Inc. Class A Common Stock",
+    "ticker": "CRWD",
+    "weight": 0.73
   },
   {
     "rank": 21,
     "company": "Amgen Inc",
     "ticker": "AMGN",
-    "weight": 0.68
+    "weight": 0.7
   },
   {
     "rank": 22,
-    "company": "Applied Materials Inc",
-    "ticker": "AMAT",
-    "weight": 0.67
+    "company": "Texas Instruments Incorporated",
+    "ticker": "TXN",
+    "weight": 0.68
   },
   {
     "rank": 23,
-    "company": "NetFlix Inc",
-    "ticker": "NFLX",
-    "weight": 0.66
+    "company": "Applied Materials Inc",
+    "ticker": "AMAT",
+    "weight": 0.68
   },
   {
     "rank": 24,
+    "company": "Lam Research Corp",
+    "ticker": "LRCX",
+    "weight": 0.65
+  },
+  {
+    "rank": 25,
     "company": "Linde plc Ordinary Share",
     "ticker": "LIN",
     "weight": 0.64
   },
   {
-    "rank": 25,
-    "company": "Lam Research Corp",
-    "ticker": "LRCX",
-    "weight": 0.63
-  },
-  {
     "rank": 26,
-    "company": "CrowdStrike Holdings, Inc. Class A Common Stock",
-    "ticker": "CRWD",
-    "weight": 0.59
+    "company": "NetFlix Inc",
+    "ticker": "NFLX",
+    "weight": 0.63
   },
   {
     "rank": 27,
@@ -163,45 +163,45 @@
   },
   {
     "rank": 28,
-    "company": "PepsiCo, Inc.",
-    "ticker": "PEP",
-    "weight": 0.52
+    "company": "KLA Corporation Common Stock",
+    "ticker": "KLAC",
+    "weight": 0.5
   },
   {
     "rank": 29,
-    "company": "Qualcomm Inc",
-    "ticker": "QCOM",
-    "weight": 0.51
+    "company": "PepsiCo, Inc.",
+    "ticker": "PEP",
+    "weight": 0.5
   },
   {
     "rank": 30,
-    "company": "Arm Holdings plc American Depositary Shares",
-    "ticker": "ARM",
-    "weight": 0.48
-  },
-  {
-    "rank": 31,
-    "company": "KLA Corporation Common Stock",
-    "ticker": "KLAC",
-    "weight": 0.48
-  },
-  {
-    "rank": 32,
     "company": "Shopify Inc. Class A subordinate voting shares",
     "ticker": "SHOP",
     "weight": 0.48
   },
   {
-    "rank": 33,
+    "rank": 31,
     "company": "T-Mobile US, Inc.",
     "ticker": "TMUS",
-    "weight": 0.48
+    "weight": 0.47
+  },
+  {
+    "rank": 32,
+    "company": "Qualcomm Inc",
+    "ticker": "QCOM",
+    "weight": 0.46
+  },
+  {
+    "rank": 33,
+    "company": "Arm Holdings plc American Depositary Shares",
+    "ticker": "ARM",
+    "weight": 0.46
   },
   {
     "rank": 34,
     "company": "Analog Devices, Inc.",
     "ticker": "ADI",
-    "weight": 0.44
+    "weight": 0.45
   },
   {
     "rank": 35,
@@ -213,31 +213,31 @@
     "rank": 36,
     "company": "Vertex Pharmaceuticals Inc",
     "ticker": "VRTX",
-    "weight": 0.36
+    "weight": 0.37
   },
   {
     "rank": 37,
-    "company": "Applovin Corporation Class A Common Stock",
-    "ticker": "APP",
-    "weight": 0.35
+    "company": "Marvell Technology, Inc. Common Stock",
+    "ticker": "MRVL",
+    "weight": 0.36
   },
   {
     "rank": 38,
-    "company": "Marvell Technology, Inc. Common Stock",
-    "ticker": "MRVL",
-    "weight": 0.33
+    "company": "Fortinet, Inc.",
+    "ticker": "FTNT",
+    "weight": 0.35
   },
   {
     "rank": 39,
-    "company": "Automatic Data Processing",
-    "ticker": "ADP",
-    "weight": 0.33
+    "company": "Applovin Corporation Class A Common Stock",
+    "ticker": "APP",
+    "weight": 0.34
   },
   {
     "rank": 40,
-    "company": "PDD Holdings Inc. American Depositary Shares",
-    "ticker": "PDD",
-    "weight": 0.33
+    "company": "Automatic Data Processing",
+    "ticker": "ADP",
+    "weight": 0.34
   },
   {
     "rank": 41,
@@ -249,103 +249,103 @@
     "rank": 42,
     "company": "Seagate Technology Holdings PLC Ordinary Shares (Ireland)",
     "ticker": "STX",
-    "weight": 0.31
+    "weight": 0.33
   },
   {
     "rank": 43,
-    "company": "Booking Holdings Inc. Common Stock",
-    "ticker": "BKNG",
-    "weight": 0.29
+    "company": "PDD Holdings Inc. American Depositary Shares",
+    "ticker": "PDD",
+    "weight": 0.32
   },
   {
     "rank": 44,
     "company": "Western Digital Corp.",
     "ticker": "WDC",
-    "weight": 0.29
+    "weight": 0.31
   },
   {
     "rank": 45,
+    "company": "Sandisk Corporation Common Stock",
+    "ticker": "SNDK",
+    "weight": 0.31
+  },
+  {
+    "rank": 46,
+    "company": "Booking Holdings Inc. Common Stock",
+    "ticker": "BKNG",
+    "weight": 0.3
+  },
+  {
+    "rank": 47,
     "company": "Marriott International Class A Common Stock",
     "ticker": "MAR",
     "weight": 0.29
   },
   {
-    "rank": 46,
+    "rank": 48,
     "company": "Airbnb, Inc. Class A Common Stock",
     "ticker": "ABNB",
     "weight": 0.28
   },
   {
-    "rank": 47,
+    "rank": 49,
     "company": "Regeneron Pharmaceuticals Inc",
     "ticker": "REGN",
-    "weight": 0.27
-  },
-  {
-    "rank": 48,
-    "company": "Fortinet, Inc.",
-    "ticker": "FTNT",
-    "weight": 0.27
-  },
-  {
-    "rank": 49,
-    "company": "Sandisk Corporation Common Stock",
-    "ticker": "SNDK",
-    "weight": 0.26
+    "weight": 0.28
   },
   {
     "rank": 50,
-    "company": "CSX Corporation",
-    "ticker": "CSX",
-    "weight": 0.25
+    "company": "Moderna, Inc. Common Stock",
+    "ticker": "MRNA",
+    "weight": 0.27
   },
   {
     "rank": 51,
-    "company": "Comcast Corp",
-    "ticker": "CMCSA",
-    "weight": 0.24
+    "company": "CSX Corporation",
+    "ticker": "CSX",
+    "weight": 0.26
   },
   {
     "rank": 52,
-    "company": "Moderna, Inc. Common Stock",
-    "ticker": "MRNA",
-    "weight": 0.24
+    "company": "Monster Beverage Corporation",
+    "ticker": "MNST",
+    "weight": 0.23
   },
   {
     "rank": 53,
-    "company": "Adobe Inc.",
-    "ticker": "ADBE",
-    "weight": 0.24
+    "company": "Cintas Corp",
+    "ticker": "CTAS",
+    "weight": 0.23
   },
   {
     "rank": 54,
-    "company": "Cintas Corp",
-    "ticker": "CTAS",
-    "weight": 0.24
+    "company": "Constellation Energy Corporation Common Stock",
+    "ticker": "CEG",
+    "weight": 0.23
   },
   {
     "rank": 55,
-    "company": "Mondelez International, Inc. Class A",
-    "ticker": "MDLZ",
+    "company": "Comcast Corp",
+    "ticker": "CMCSA",
     "weight": 0.23
   },
   {
     "rank": 56,
-    "company": "Constellation Energy Corporation Common Stock",
-    "ticker": "CEG",
-    "weight": 0.22
+    "company": "Adobe Inc.",
+    "ticker": "ADBE",
+    "weight": 0.23
   },
   {
     "rank": 57,
-    "company": "Cadence Design Systems",
-    "ticker": "CDNS",
+    "company": "Mondelez International, Inc. Class A",
+    "ticker": "MDLZ",
     "weight": 0.22
   },
   {
     "rank": 58,
-    "company": "Monster Beverage Corporation",
-    "ticker": "MNST",
-    "weight": 0.22
+    "company": "Cadence Design Systems",
+    "ticker": "CDNS",
+    "weight": 0.21
   },
   {
     "rank": 59,
@@ -361,20 +361,20 @@
   },
   {
     "rank": 61,
-    "company": "O'Reilly Automotive, Inc.",
-    "ticker": "ORLY",
+    "company": "DoorDash, Inc. Class A Common Stock",
+    "ticker": "DASH",
     "weight": 0.2
   },
   {
     "rank": 62,
-    "company": "DoorDash, Inc. Class A Common Stock",
-    "ticker": "DASH",
-    "weight": 0.19
+    "company": "Honeywell International, Inc.",
+    "ticker": "HON",
+    "weight": 0.2
   },
   {
     "rank": 63,
-    "company": "Honeywell International, Inc.",
-    "ticker": "HON",
+    "company": "O'Reilly Automotive, Inc.",
+    "ticker": "ORLY",
     "weight": 0.19
   },
   {
@@ -385,45 +385,45 @@
   },
   {
     "rank": 65,
-    "company": "Ross Stores Inc",
-    "ticker": "ROST",
+    "company": "American Electric Power Company, Inc.",
+    "ticker": "AEP",
     "weight": 0.19
   },
   {
     "rank": 66,
-    "company": "American Electric Power Company, Inc.",
-    "ticker": "AEP",
+    "company": "NXP Semiconductors N.V.",
+    "ticker": "NXPI",
     "weight": 0.18
   },
   {
     "rank": 67,
-    "company": "NXP Semiconductors N.V.",
-    "ticker": "NXPI",
-    "weight": 0.17
+    "company": "Datadog, Inc. Class A Common Stock",
+    "ticker": "DDOG",
+    "weight": 0.18
   },
   {
     "rank": 68,
-    "company": "Monolithic Power Systems, Inc.",
-    "ticker": "MPWR",
-    "weight": 0.16
+    "company": "Ross Stores Inc",
+    "ticker": "ROST",
+    "weight": 0.17
   },
   {
     "rank": 69,
-    "company": "Fastenal Co",
-    "ticker": "FAST",
-    "weight": 0.16
+    "company": "Monolithic Power Systems, Inc.",
+    "ticker": "MPWR",
+    "weight": 0.17
   },
   {
     "rank": 70,
-    "company": "Datadog, Inc. Class A Common Stock",
-    "ticker": "DDOG",
-    "weight": 0.16
+    "company": "Fastenal Co",
+    "ticker": "FAST",
+    "weight": 0.17
   },
   {
     "rank": 71,
     "company": "Paccar Inc",
     "ticker": "PCAR",
-    "weight": 0.15
+    "weight": 0.16
   },
   {
     "rank": 72,
@@ -433,98 +433,98 @@
   },
   {
     "rank": 73,
-    "company": "Honeywell Aerospace Inc. Common Stock",
-    "ticker": "HONA",
+    "company": "Coca-Cola Europacific Partners plc Ordinary Shares",
+    "ticker": "CCEP",
     "weight": 0.14
   },
   {
     "rank": 74,
-    "company": "Autodesk Inc",
-    "ticker": "ADSK",
-    "weight": 0.14
-  },
-  {
-    "rank": 75,
     "company": "Xcel Energy, Inc.",
     "ticker": "XEL",
     "weight": 0.14
   },
   {
+    "rank": 75,
+    "company": "Lumentum Holdings Inc. Common Stock",
+    "ticker": "LITE",
+    "weight": 0.14
+  },
+  {
     "rank": 76,
-    "company": "Coca-Cola Europacific Partners plc Ordinary Shares",
-    "ticker": "CCEP",
+    "company": "Honeywell Aerospace Inc. Common Stock",
+    "ticker": "HONA",
     "weight": 0.14
   },
   {
     "rank": 77,
     "company": "Diamondback Energy, Inc.",
     "ticker": "FANG",
-    "weight": 0.13
+    "weight": 0.14
   },
   {
     "rank": 78,
+    "company": "Autodesk Inc",
+    "ticker": "ADSK",
+    "weight": 0.13
+  },
+  {
+    "rank": 79,
     "company": "Keurig Dr Pepper Inc.",
     "ticker": "KDP",
     "weight": 0.13
   },
   {
-    "rank": 79,
-    "company": "PayPal Holdings, Inc. Common Stock",
-    "ticker": "PYPL",
-    "weight": 0.13
-  },
-  {
     "rank": 80,
-    "company": "Thomson Reuters Corporation Common Shares",
-    "ticker": "TRI",
-    "weight": 0.13
-  },
-  {
-    "rank": 81,
-    "company": "Exelon Corporation",
-    "ticker": "EXC",
-    "weight": 0.13
-  },
-  {
-    "rank": 82,
     "company": "Roper Technologies, Inc. Common Stock",
     "ticker": "ROP",
     "weight": 0.13
   },
   {
-    "rank": 83,
+    "rank": 81,
     "company": "Baker Hughes Company",
     "ticker": "BKR",
-    "weight": 0.12
+    "weight": 0.13
+  },
+  {
+    "rank": 82,
+    "company": "Thomson Reuters Corporation Common Shares",
+    "ticker": "TRI",
+    "weight": 0.13
+  },
+  {
+    "rank": 83,
+    "company": "PayPal Holdings, Inc. Common Stock",
+    "ticker": "PYPL",
+    "weight": 0.13
   },
   {
     "rank": 84,
-    "company": "Lumentum Holdings Inc. Common Stock",
-    "ticker": "LITE",
-    "weight": 0.12
+    "company": "Exelon Corporation",
+    "ticker": "EXC",
+    "weight": 0.13
   },
   {
     "rank": 85,
-    "company": "Workday, Inc. Class A Common Stock",
-    "ticker": "WDAY",
-    "weight": 0.11
+    "company": "Ferrovial N.V. Ordinary Shares",
+    "ticker": "FER",
+    "weight": 0.12
   },
   {
     "rank": 86,
-    "company": "Ferrovial N.V. Ordinary Shares",
-    "ticker": "FER",
-    "weight": 0.11
+    "company": "Take-Two Interactive Software Inc",
+    "ticker": "TTWO",
+    "weight": 0.12
   },
   {
     "rank": 87,
-    "company": "Take-Two Interactive Software Inc",
-    "ticker": "TTWO",
+    "company": "Paychex Inc",
+    "ticker": "PAYX",
     "weight": 0.11
   },
   {
     "rank": 88,
-    "company": "Paychex Inc",
-    "ticker": "PAYX",
+    "company": "Workday, Inc. Class A Common Stock",
+    "ticker": "WDAY",
     "weight": 0.11
   },
   {
@@ -535,69 +535,69 @@
   },
   {
     "rank": 90,
-    "company": "Old Dominion Freight Line",
-    "ticker": "ODFL",
+    "company": "Rocket Lab Corporation Common Stock",
+    "ticker": "RKLB",
     "weight": 0.1
   },
   {
     "rank": 91,
-    "company": "Astera Labs, Inc. Common Stock",
-    "ticker": "ALAB",
+    "company": "Old Dominion Freight Line",
+    "ticker": "ODFL",
     "weight": 0.1
   },
   {
     "rank": 92,
     "company": "Teradyne, Inc. Common Stock",
     "ticker": "TER",
-    "weight": 0.09
+    "weight": 0.1
   },
   {
     "rank": 93,
-    "company": "Strategy Inc Common Stock Class A",
-    "ticker": "MSTR",
+    "company": "Astera Labs, Inc. Common Stock",
+    "ticker": "ALAB",
     "weight": 0.09
   },
   {
     "rank": 94,
-    "company": "Rocket Lab Corporation Common Stock",
-    "ticker": "RKLB",
-    "weight": 0.09
-  },
-  {
-    "rank": 95,
     "company": "Microchip Technology Inc",
     "ticker": "MCHP",
     "weight": 0.09
   },
   {
-    "rank": 96,
-    "company": "DexCom, Inc.",
-    "ticker": "DXCM",
-    "weight": 0.08
-  },
-  {
-    "rank": 97,
-    "company": "Copart Inc",
-    "ticker": "CPRT",
-    "weight": 0.08
-  },
-  {
-    "rank": 98,
+    "rank": 95,
     "company": "Axon Enterprise, Inc. Common Stock",
     "ticker": "AXON",
     "weight": 0.08
   },
   {
-    "rank": 99,
+    "rank": 96,
     "company": "Nebius Group N.V. Class A Ordinary Shares",
     "ticker": "NBIS",
+    "weight": 0.08
+  },
+  {
+    "rank": 97,
+    "company": "Strategy Inc Common Stock Class A",
+    "ticker": "MSTR",
+    "weight": 0.07
+  },
+  {
+    "rank": 98,
+    "company": "DexCom, Inc.",
+    "ticker": "DXCM",
+    "weight": 0.07
+  },
+  {
+    "rank": 99,
+    "company": "CoreWeave, Inc. Class A Common Stock",
+    "ticker": "CRWV",
     "weight": 0.07
   },
   {
     "rank": 100,
-    "company": "CoreWeave, Inc. Class A Common Stock",
-    "ticker": "CRWV",
-    "weight": 0.06
+    "company": "Copart Inc",
+    "ticker": "CPRT",
+    "weight": 0.07
   },
   {
     "rank": 101,

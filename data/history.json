@@ -3414,5 +3414,66 @@
         }
       ]
     }
+  },
+  {
+    "date": "2026-12-06",
+    "nasdaq100": {
+      "total": 101,
+      "halal": 66,
+      "excluded": 35,
+      "doubtful": 14,
+      "halal_weight_pct": 54.94,
+      "top5": [
+        {
+          "ticker": "AAPL",
+          "weight": 24.3
+        },
+        {
+          "ticker": "NVDA",
+          "weight": 16.2
+        },
+        {
+          "ticker": "TSLA",
+          "weight": 7.84
+        },
+        {
+          "ticker": "AVGO",
+          "weight": 7.32
+        },
+        {
+          "ticker": "MU",
+          "weight": 3.99
+        }
+      ]
+    },
+    "sp500": {
+      "total": 503,
+      "halal": 225,
+      "excluded": 278,
+      "doubtful": 18,
+      "halal_weight_pct": 52.84,
+      "top5": [
+        {
+          "ticker": "AAPL",
+          "weight": 14.27
+        },
+        {
+          "ticker": "NVDA",
+          "weight": 9.51
+        },
+        {
+          "ticker": "TSLA",
+          "weight": 4.61
+        },
+        {
+          "ticker": "AVGO",
+          "weight": 4.29
+        },
+        {
+          "ticker": "LLY",
+          "weight": 3.61
+        }
+      ]
+    }
   }
 ]
